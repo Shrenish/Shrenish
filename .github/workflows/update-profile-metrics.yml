@@ -27,6 +27,8 @@ jobs:
     steps:
       - name: Checkout profile repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -49,4 +51,6 @@ jobs:
             exit 0
           fi
           git commit -m "chore(stats): update profile telemetry SVGs"
-          git push
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
