@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="176" viewBox="0 0 1100 176" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub Overview Metrics for Shrenish</title>
+  <desc id="desc">365-day contributions: 143, Public repositories: 16, Stars: 0, Followers: 4.</desc>
+  <rect width="1100" height="176" rx="12" fill="#0F172A"/>
+  <text x="28" y="34" fill="#14B8A6" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="2">TELEMETRY // OVERVIEW</text>
+  <text x="1072" y="34" text-anchor="end" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">UPDATED 2026-12-29 15:10 UTC</text>
+  <g transform="translate(28, 54)">
+    <rect width="248" height="96" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <rect width="248" height="3" rx="1.5" fill="#14B8A6"/>
+    <text x="16" y="26" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">CONTRIBUTIONS (365D)</text>
+    <text x="16" y="62" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="800">143</text>
+    <text x="16" y="82" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">All GitHub activity</text>
+  </g>
+  <g transform="translate(292, 54)">
+    <rect width="248" height="96" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <rect width="248" height="3" rx="1.5" fill="#3B82F6"/>
+    <text x="16" y="26" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">PUBLIC REPOSITORIES</text>
+    <text x="16" y="62" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="800">16</text>
+    <text x="16" y="82" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">13 original · 3 forked</text>
+  </g>
+  <g transform="translate(556, 54)">
+    <rect width="248" height="96" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <rect width="248" height="3" rx="1.5" fill="#F59E0B"/>
+    <text x="16" y="26" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">PUBLIC STARS</text>
+    <text x="16" y="62" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="800">0</text>
+    <text x="16" y="82" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">Across original public repos</text>
+  </g>
+  <g transform="translate(820, 54)">
+    <rect width="248" height="96" rx="8" fill="#1E293B" stroke="#334155" stroke-width="1"/>
+    <rect width="248" height="3" rx="1.5" fill="#F43F5E"/>
+    <text x="16" y="26" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">FOLLOWERS</text>
+    <text x="16" y="62" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="800">4</text>
+    <text x="16" y="82" fill="#64748B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">GitHub network</text>
+  </g>
+</svg>

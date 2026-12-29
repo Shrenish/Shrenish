@@ -1,161 +1,107 @@
-<!--
-  GitHub Profile README
-  Focus: original engineering work, verified project details, and collaborative contributions.
--->
-
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Shrenish/Shrenish/main/assets/profile-banner.svg" alt="Shrenish Saravanan — Software Developer and AI Engineer" width="100%" />
-  <br/>
-  <br/>
-  <a href="https://shrenish.is-a.dev">
-    <img src="https://img.shields.io/badge/PORTFOLIO-Explore%20ZEUS-0B1220?style=for-the-badge&logo=vercel&logoColor=67E8F9" alt="Portfolio" />
-  </a>
-  <a href="https://www.linkedin.com/in/shrenish-saravanan/">
-    <img src="https://img.shields.io/badge/LINKEDIN-Connect-0B1220?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
-  </a>
-  <a href="mailto:shrenishfuture@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-Contact-0B1220?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" />
-  </a>
-  <br/>
-  <sub>Chennai, India · B.E. Computer Science & Engineering</sub>
+  <img src="assets/masthead.svg" alt="Shrenish Saravanan — Software Developer and AI Engineer" width="100%" />
 </div>
+
+<p align="center">
+  <a href="https://shrenish.is-a.dev"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/shrenish-saravanan/"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:shrenishfuture@gmail.com"><strong>Email</strong></a>
+  <br/>
+  <sub>Chennai, India · B.E. Computer Science and Engineering</sub>
+</p>
 
 ---
 
-## / PROFILE
+### `00 //` FIELDNOTES
 
-I build full-stack applications and AI-driven tools, with a focus on backend systems, practical machine-learning workflows, and interfaces that are straightforward to use.
+I build full-stack applications, Python-based systems, machine-learning workflows, and interactive digital products. My interests sit at the intersection of applied AI, backend engineering, practical automation, and thoughtful user experiences.
 
-- **Current direction:** Full-stack engineering and applied AI.
-- **Working areas:** Web applications, Python services, ML workflows, APIs, and IoT-connected prototypes.
-- **Approach:** Understand the system, build the implementation, test the workflow, and refine it from actual use.
-- **Education:** B.E. Computer Science and Engineering.
+I prefer understanding how a system behaves before writing code for it, working comfortably across frontend and backend boundaries, and using AI only where it solves a concrete problem. I learn by building, testing, and refining working implementations.
 
-## / SELECTED PROJECTS
+---
+
+### `01 //` SELECTED ENGINEERING WORK
+
+#### 01 · ZEUS — Interactive 3D Architectural Portfolio
+`FLAGSHIP` · `NEXT.JS · REACT · TYPESCRIPT · THREE.JS · REACT THREE FIBER` · [Repository](https://github.com/Shrenish/ZEUS-Portfolio) · [Live Experience](https://shrenish.is-a.dev)
+
+<img src="assets/zeus-schematic.svg" alt="ZEUS 7-District Architectural Schematic" width="100%" />
+
+Instead of a conventional scrolling resume, ZEUS presents my work as an interactive 3D architectural miniature world. I designed and built seven distinct districts—organizing projects, skills, career history, achievements, and contact—paired with 3D world navigation and DOM-based information panels for accessible reading.
+
+---
+
+#### 02 · CONVOX — Voice-First Spoken-English Practice Platform
+`AI · FULL-STACK` · `FASTAPI · NEXT.JS · SQLITE · STT / TTS` · [Repository](https://github.com/Shrenish/Convox--Spoken_English_tool)
+
+CONVOX addresses structured spoken-English practice through a decoupled conversation and assessment architecture. I implemented a FastAPI backend, Next.js frontend, and SQLite persistence layer that separates the real-time AI conversation engine (with speech-to-text and text-to-speech) from a **14-dimension CORE evaluation framework**. The system produces evidence-linked feedback, models learner progress, and adapts scenario recommendations over time.
+
+---
+
+#### 03 · AURA — Sensory-Overload Support Prototype
+`COLLABORATIVE PROJECT · CONTRIBUTOR` · `ESP32-S3 · BLE · FASTAPI · SCIKIT-LEARN` · [Repository](https://github.com/Kaul190905/AURA)
+
+AURA is a team-built wearable IoT prototype exploring sensory-overload support using physiological and environmental signals. Built around an ESP32-S3 with MAX30102 and TMP117 sensors streaming over Bluetooth Low Energy, the system pairs Python/FastAPI services and scikit-learn models for pattern, risk, wellness, and prediction workflows alongside mobile app components. *Exploratory support-oriented prototype; not a medical diagnostic tool.*
+
+---
+
+#### 04 · SMS Spam Identifier — Supervised Classification Workflow
+`INDEPENDENT IMPLEMENTATION` · `PYTHON · COUNTVECTORIZER · MULTINOMIAL NAIVE BAYES` · [Repository](https://github.com/Shrenish/Spam-Identifier-ML-project)
+
+After studying Multinomial Naive Bayes, I designed and implemented my own end-to-end classification pipeline on the SMS Spam Collection dataset—covering text preprocessing, `CountVectorizer` feature extraction, an 80/20 train-test split, evaluation, and message prediction.
+
+> **Notebook-recorded evaluation:** `99.01%` accuracy · `97.89%` precision · `94.56%` recall *(measured on the notebook test split, not a guarantee of real-world performance)*.
+
+---
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Shrenish/ZEUS-Portfolio">01 · ZEUS Portfolio</a></h3>
-      <p><strong>FLAGSHIP</strong></p>
-      <p>A developer portfolio presented as an interactive 3D architectural world. Seven districts organize projects, skills, experience, achievements, and contact information.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Three.js-111111?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
-      </p>
-      <p><a href="https://shrenish.is-a.dev">Live experience ↗</a></p>
+      <strong>05 · Spam Manager</strong><br/>
+      <sub><code>PYTHON · SHA-1 · NAIVE BAYES · SQLITE · CLI</code></sub><br/><br/>
+      A separate hybrid spam-detection system combining normalized message signatures and SHA-1 content digesting with <code>CountVectorizer</code> + Multinomial Naive Bayes, an SQLite feedback store, automatic high-confidence signature learning, and a CLI workflow.<br/><br/>
+      <a href="https://github.com/Shrenish/Spam-Manager-Project">Repository →</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Shrenish/Convox--Spoken_English_tool">02 · CONVOX</a></h3>
-      <p><strong>AI · FULL STACK</strong></p>
-      <p>A turn-based spoken-English practice platform with AI conversation scenarios, a separate evaluation pipeline, evidence-linked feedback, and learner progress tracking.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-        <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Kaul190905/AURA">03 · AURA</a></h3>
-      <p><strong>COLLABORATIVE PROJECT · CONTRIBUTOR</strong></p>
-      <p>A wearable and IoT prototype exploring sensory-overload support through physiological and environmental signals, BLE telemetry, backend services, and ML-based estimation. Exploratory support system; not a diagnostic tool.</p>
-      <p>
-        <img src="https://img.shields.io/badge/ESP32--S3-303030?style=flat-square" alt="ESP32-S3" />
-        <img src="https://img.shields.io/badge/BLE-2563EB?style=flat-square" alt="BLE" />
-        <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Shrenish/Spam-Identifier-ML-project">04 · SMS Spam Identifier</a></h3>
-      <p><strong>INDEPENDENT IMPLEMENTATION</strong></p>
-      <p>My own notebook implementation of SMS spam classification using CountVectorizer and Multinomial Naive Bayes. I studied the underlying concept, then built the data workflow, training, evaluation, and message-prediction steps for this project.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Naive%20Bayes-7C3AED?style=flat-square" alt="Naive Bayes" />
-        <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Shrenish/Spam-Manager-Project">05 · Spam Manager</a></h3>
-      <p><strong>PYTHON · DETECTION SYSTEM</strong></p>
-      <p>A separate hybrid spam-detection prototype combining normalized message signatures, Multinomial Naive Bayes probabilities, SQLite feedback, and a command-line workflow.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-        <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Shrenish/Modern-Scientific-Calculator-">06 · Scientific Calculator</a></h3>
-      <p><strong>DESKTOP · PYTHON</strong></p>
-      <p>A Tkinter desktop math application with scientific and programmer calculations, interactive graphing, offline problem solving, optional cloud AI, unit conversion, matrices, and statistics.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Tkinter-2C3E50?style=flat-square" alt="Tkinter" />
-        <img src="https://img.shields.io/badge/Unit%20Tests-23-15803D?style=flat-square" alt="23 unit tests" />
-      </p>
+      <strong>06 · Scientific Calculator</strong><br/>
+      <sub><code>PYTHON · TKINTER · DESKTOP · 23 UNIT TESTS</code></sub><br/><br/>
+      A desktop mathematical application supporting scientific and programmer modes, interactive graphing, a local math-solving engine, optional cloud AI integration, matrix operations, unit conversion, and statistics/regression.<br/><br/>
+      <a href="https://github.com/Shrenish/Modern-Scientific-Calculator-">Repository →</a>
     </td>
   </tr>
 </table>
 
-<p align="center"><a href="https://shrenish.is-a.dev">See more work and project details on the portfolio ↗</a></p>
+---
 
-## / CORE STACK
+### `02 //` GITHUB TELEMETRY
 
-**Languages**
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=111111" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+<p align="center">
+  <img src="assets/stats/overview.svg" alt="GitHub overview metrics for Shrenish" width="100%" />
+</p>
+<p align="center">
+  <img src="assets/stats/languages.svg" alt="Language distribution by public repository bytes" width="100%" />
+</p>
+<p align="center">
+  <img src="assets/stats/activity.svg" alt="12-month GitHub contribution rhythm" width="100%" />
 </p>
 
-**Frontend and backend**
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-111111?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-</p>
-
-**AI, data and tools**
-
-<p>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=111111" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111111" alt="Linux" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-</p>
-
-**AI integrations:** Anthropic · OpenAI · Groq · Google Gemini · OpenRouter
-
-## / GITHUB TELEMETRY
-
-<div align="center">
-  <a href="https://github.com/Shrenish">
-    <img height="170" src="https://github-stats-extended.vercel.app/api?username=Shrenish&show_icons=true&hide_border=true&theme=transparent&bg_color=0B1120&title_color=67E8F9&text_color=C7D2FE&icon_color=A78BFA" alt="GitHub statistics for Shrenish" />
-  </a>
-  <a href="https://github.com/Shrenish">
-    <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Shrenish&layout=compact&langs_count=6&hide_border=true&theme=transparent&bg_color=0B1120&title_color=67E8F9&text_color=C7D2FE" alt="Most-used languages across public repositories" />
-  </a>
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=Shrenish&theme=transparent&hide_border=true&background=0B1120&ring=67E8F9&fire=A78BFA&currStreakLabel=C7D2FE" alt="GitHub contribution streak" />
-</div>
+<sub>Metrics are queried daily from GitHub's GraphQL API via GitHub Actions. Contributions include commits, PRs, issues, and reviews; language percentages reflect byte volume across public non-fork repositories. See <a href="docs/stats-methodology.md">methodology</a>.</sub>
 
 ---
 
-<div align="center">
-  <sub>Build deliberately. Learn continuously. Ship useful things.</sub>
-</div>
+### `03 //` TECHNICAL STACK
+
+| Domain | Technologies |
+|---|---|
+| **Programming** | Python · JavaScript · TypeScript · SQL |
+| **Frontend & Product** | React · Next.js · React Native · Tailwind CSS · Figma |
+| **Backend** | FastAPI · Node.js · REST APIs · SQLite / SQL |
+| **AI & Data** | Scikit-learn · Pandas · NumPy · Multinomial Naive Bayes · LLM Integration · Prompt Engineering |
+| **Infrastructure & Tools** | Git · GitHub · Docker · Linux · Supabase · Firebase |
+| **AI Integrations** | Anthropic · OpenAI · Groq · Google Gemini · OpenRouter |
+
+---
+
+<p align="center">
+  <sub>Shrenish Saravanan · <a href="https://shrenish.is-a.dev">shrenish.is-a.dev</a> · <a href="mailto:shrenishfuture@gmail.com">shrenishfuture@gmail.com</a></sub>
+</p>
