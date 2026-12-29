@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-labelledby="title desc">
+  <title id="title">Shrenish — Software Developer and AI Engineer</title>
+  <desc id="desc">A custom midnight technical header with pink, violet, cyan and amber linework.</desc>
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#FF6AD5"/><stop offset=".48" stop-color="#9D7BFF"/><stop offset="1" stop-color="#00E5FF"/></linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#C9D1D9" stroke-opacity=".075"/></pattern>
+  </defs>
+  <rect width="1200" height="230" rx="16" fill="#0D1117" stroke="#9D7BFF" stroke-opacity=".7"/>
+  <rect width="1200" height="230" rx="16" fill="url(#grid)"/>
+  <path d="M0 180H1200" stroke="#C9D1D9" stroke-opacity=".12"/>
+  <path d="M745 0L975 230M855 0L1085 230M965 0L1195 230" stroke="#9D7BFF" stroke-opacity=".12"/>
+  <rect x="42" y="38" width="4" height="154" rx="2" fill="url(#line)"/>
+  <text x="70" y="62" fill="#00E5FF" font-family="monospace" font-size="13" font-weight="700" letter-spacing="3">SOFTWARE DEVELOPER  /  AI ENGINEER</text>
+  <text x="66" y="125" fill="#C9D1D9" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="1">SHRENISH</text>
+  <path d="M70 145H520" stroke="url(#line)" stroke-width="3" stroke-linecap="round"/>
+  <text x="70" y="176" fill="#C9D1D9" font-family="Arial, Helvetica, sans-serif" font-size="17">Full-stack systems · Applied AI · Interactive products</text>
+  <g transform="translate(970 112)" fill="none" stroke="url(#line)" stroke-width="2">
+    <path d="M0 -76L66 -38L66 38L0 76L-66 38L-66 -38Z"/>
+    <path d="M0 -50L44 -25L44 25L0 50L-44 25L-44 -25Z" opacity=".8"/>
+    <path d="M0 -76V-50M66 -38L44 -25M66 38L44 25M0 76V50M-66 38L-44 25M-66 -38L-44 -25"/>
+    <circle r="20" fill="#9D7BFF" fill-opacity=".18" stroke="#00E5FF"/>
+    <circle r="5" fill="#FFD166" stroke="none"/>
+  </g>
+  <text x="1150" y="205" text-anchor="end" fill="#C9D1D9" opacity=".55" font-family="monospace" font-size="10" letter-spacing="2">CHENNAI / INDIA</text>
+</svg>
