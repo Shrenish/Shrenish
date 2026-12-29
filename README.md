@@ -83,7 +83,7 @@ I build full-stack applications, Python-based systems, and applied AI workflows.
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,js,ts,java,react,nextjs,fastapi,pytorch,sklearn,git,docker,githubactions,linux,supabase,firebase,figma&theme=dark" alt="Technology icons for Python, JavaScript, TypeScript, Java, React, Next.js, FastAPI, PyTorch, scikit-learn, Git, Docker, GitHub Actions, Linux, Supabase, Firebase, and Figma"/>
+    <img src="https://skillicons.dev/icons?i=py,js,ts,java,react,nextjs,fastapi,pytorch,sklearn,git,docker,githubactions,linux,supabase,firebase,figma&amp;theme=dark" alt="Technology icons for Python, JavaScript, TypeScript, Java, React, Next.js, FastAPI, PyTorch, scikit-learn, Git, Docker, GitHub Actions, Linux, Supabase, Firebase, and Figma"/>
   </a>
 </p>
 
