@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-labelledby="title desc">
+  <title id="title">CONVOX — AI Spoken-English Practice</title>
+  <desc id="desc">Project card for CONVOX, a voice-first spoken-English practice application using Next.js, FastAPI, SQLite, speech services, and a 14-dimension evaluation framework.</desc>
+  <rect width="1100" height="300" rx="16" fill="#0D1117" stroke="#00E5FF"/>
+  <rect width="1100" height="5" rx="2.5" fill="#00E5FF"/>
+  <path d="M740 40V260M780 40V260M820 40V260M860 40V260M900 40V260M940 40V260M980 40V260" stroke="#00E5FF" stroke-opacity=".12"/>
+  <text x="42" y="54" fill="#00E5FF" font-family="monospace" font-size="15" font-weight="700" letter-spacing="3">02 / AI + FULL STACK</text>
+  <text x="42" y="120" fill="#C9D1D9" font-family="Arial, sans-serif" font-size="52" font-weight="700">CONVOX</text>
+  <text x="44" y="158" fill="#9D7BFF" font-family="monospace" font-size="16" letter-spacing="2">VOICE-FIRST LEARNING PLATFORM</text>
+  <text x="44" y="205" fill="#C9D1D9" font-family="Arial, sans-serif" font-size="19">Scenario conversations with evidence-linked, 14-dimension feedback.</text>
+  <text x="44" y="242" fill="#FFD166" font-family="monospace" font-size="14">FASTAPI  /  NEXT.JS  /  SQLITE  /  SPEECH APIs</text>
+  <g transform="translate(875 150)" fill="none" stroke="#00E5FF" stroke-width="4" stroke-linecap="round">
+    <path d="M-115 0V-18M-94 0V-43M-73 0V-26M-52 0V-66M-31 0V-34M-10 0V-80M11 0V-48M32 0V-62M53 0V-27M74 0V-50M95 0V-19"/>
+    <path d="M-125 0H125" stroke="#9D7BFF" stroke-width="1" stroke-opacity=".5"/>
+  </g>
+  <text x="1055" y="270" text-anchor="end" fill="#C9D1D9" opacity=".6" font-family="monospace" font-size="11" letter-spacing="2">SHRENISH / 2026</text>
+</svg>
