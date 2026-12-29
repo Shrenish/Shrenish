@@ -176,11 +176,18 @@ def render_overview_svg(
 
 
 def render_languages_svg(lang_bytes: list[tuple[str, int, str]], updated_at: str) -> str:
-    total = sum(b for _, b, _ in lang_bytes)
+    total = sum(size for _, size, _ in lang_bytes)
     if total <= 0:
         raise RuntimeError("Total language bytes is zero; refusing to render empty chart.")
 
-    top = lang_bytes[:6]
+    # Show the eight largest languages; group the remainder honestly as Other.
+    visible = lang_bytes[:8]
+    visible_total = sum(size for _, size, _ in visible)
+    plot_items = list(visible)
+    other_size = total - visible_total
+    if other_size > 0:
+        plot_items.append(("Other", other_size, "#7CFF6B"))
+
     bar_x = 28
     bar_y = 58
     bar_w = 1044
@@ -188,22 +195,20 @@ def render_languages_svg(lang_bytes: list[tuple[str, int, str]], updated_at: str
 
     segments = []
     cur_x = float(bar_x)
-    for idx, (name, size, color) in enumerate(top):
-        w = (size / total) * bar_w
-        if idx == len(top) - 1:
-            w = (bar_x + bar_w) - cur_x
-        if w > 0:
+    for name, size, color in plot_items:
+        width = (size / total) * bar_w
+        if width > 0:
             segments.append(
-                f'    <rect x="{cur_x:.2f}" y="{bar_y}" width="{max(w, 2.0):.2f}" height="{bar_h}" fill="{html.escape(color)}"/>'
+                f'    <rect x="{cur_x:.2f}" y="{bar_y}" width="{width:.2f}" height="{bar_h}" fill="{html.escape(color)}"/>'
             )
-        cur_x += w
+        cur_x += width
 
     legend_items = []
-    for idx, (name, size, color) in enumerate(top):
+    for idx, (name, size, color) in enumerate(plot_items):
         col = idx % 3
         row = idx // 3
         lx = 28 + col * 356
-        ly = 102 + row * 32
+        ly = 103 + row * 29
         pct = (size / total) * 100
         legend_items.append(
             f"""  <g transform="translate({lx}, {ly})">
@@ -213,16 +218,16 @@ def render_languages_svg(lang_bytes: list[tuple[str, int, str]], updated_at: str
   </g>"""
         )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="168" viewBox="0 0 1100 168" role="img" aria-labelledby="title desc">
-  <title id="title">Language Distribution by Repository Bytes</title>
-  <desc id="desc">Language breakdown across public non-fork repositories owned by {html.escape(USERNAME)}.</desc>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="205" viewBox="0 0 1100 205" role="img" aria-labelledby="title desc">
+  <title id="title">Top Languages by Repository Bytes</title>
+  <desc id="desc">Top eight languages plus other, calculated from code bytes across public non-fork repositories owned by {html.escape(USERNAME)}.</desc>
   <defs>
     <clipPath id="barClip">
       <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="8"/>
     </clipPath>
   </defs>
-  <rect width="1100" height="168" rx="12" fill="{PALETTE['bg']}"/>
-  <text x="28" y="34" fill="{PALETTE['blue']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="2">TELEMETRY // LANGUAGES (PUBLIC NON-FORK REPO BYTES)</text>
+  <rect width="1100" height="205" rx="12" fill="{PALETTE['bg']}"/>
+  <text x="28" y="34" fill="{PALETTE['blue']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="2">TELEMETRY // TOP LANGUAGES BY CODE BYTES</text>
   <text x="1072" y="34" text-anchor="end" fill="{PALETTE['subtle']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">UPDATED {html.escape(updated_at)}</text>
   <g clip-path="url(#barClip)">
 {chr(10).join(segments)}
@@ -230,7 +235,6 @@ def render_languages_svg(lang_bytes: list[tuple[str, int, str]], updated_at: str
 {chr(10).join(legend_items)}
 </svg>
 """
-
 
 def render_activity_svg(monthly_counts: list[tuple[str, int]], updated_at: str) -> str:
     max_val = max((c for _, c in monthly_counts), default=1) or 1
