@@ -140,36 +140,32 @@ def render_overview_svg(
     updated_at: str,
 ) -> str:
     metrics = [
-        ("CONTRIBUTIONS (365D)", f"{contributions_365:,}", "All GitHub activity", PALETTE["teal"]),
-        (
-            "PUBLIC REPOSITORIES",
-            f"{total_public_repos:,}",
-            f"{original_public_repos} original · {total_public_repos - original_public_repos} forked",
-            PALETTE["blue"],
-        ),
+        ("CONTRIBUTIONS / 365D", f"{contributions_365:,}", "GitHub-recognized activity", PALETTE["teal"]),
+        ("PUBLIC REPOSITORIES", f"{total_public_repos:,}", f"{original_public_repos} original / {total_public_repos - original_public_repos} forked", PALETTE["blue"]),
         ("PUBLIC STARS", f"{total_stars:,}", "Across original public repos", PALETTE["amber"]),
         ("FOLLOWERS", f"{followers:,}", "GitHub network", PALETTE["rose"]),
     ]
-
     cards = []
     for idx, (label, value, sub, color) in enumerate(metrics):
-        x = 28 + idx * 264
+        col = idx % 2
+        row = idx // 2
+        x = 18 + col * 266
+        y = 58 + row * 86
         cards.append(
-            f"""  <g transform="translate({x}, 54)">
-    <rect width="248" height="96" rx="8" fill="{PALETTE['card']}" stroke="{PALETTE['border']}" stroke-width="1"/>
-    <rect width="248" height="3" rx="1.5" fill="{color}"/>
-    <text x="16" y="26" fill="{PALETTE['muted']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1">{html.escape(label)}</text>
-    <text x="16" y="62" fill="{PALETTE['text']}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="800">{html.escape(value)}</text>
-    <text x="16" y="82" fill="{PALETTE['subtle']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">{html.escape(sub)}</text>
+            f"""  <g transform="translate({x}, {y})">
+    <rect width="248" height="72" rx="7" fill="{PALETTE['bg']}" stroke="{color}" stroke-width="1"/>
+    <rect width="3" height="72" rx="1.5" fill="{color}"/>
+    <text x="14" y="18" fill="{PALETTE['muted']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing=".7">{html.escape(label)}</text>
+    <text x="14" y="48" fill="{PALETTE['text']}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25" font-weight="800">{html.escape(value)}</text>
+    <text x="96" y="47" fill="{PALETTE['subtle']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2">{html.escape(sub)}</text>
   </g>"""
         )
-
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="176" viewBox="0 0 1100 176" role="img" aria-labelledby="title desc">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="540" height="244" viewBox="0 0 540 244" role="img" aria-labelledby="title desc">
   <title id="title">GitHub Overview Metrics for {html.escape(USERNAME)}</title>
-  <desc id="desc">365-day contributions: {contributions_365}, Public repositories: {total_public_repos}, Stars: {total_stars}, Followers: {followers}.</desc>
-  <rect width="1100" height="176" rx="12" fill="{PALETTE['bg']}"/>
-  <text x="28" y="34" fill="{PALETTE['teal']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="2">TELEMETRY // OVERVIEW</text>
-  <text x="1072" y="34" text-anchor="end" fill="{PALETTE['subtle']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">UPDATED {html.escape(updated_at)}</text>
+  <desc id="desc">365-day contributions: {contributions_365}, public repositories: {total_public_repos}, public stars: {total_stars}, followers: {followers}.</desc>
+  <rect width="540" height="244" rx="10" fill="{PALETTE['bg']}" stroke="{PALETTE['border']}"/>
+  <text x="18" y="30" fill="{PALETTE['teal']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4">GITHUB / OVERVIEW</text>
+  <text x="522" y="30" text-anchor="end" fill="{PALETTE['subtle']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">{html.escape(updated_at)}</text>
 {chr(10).join(cards)}
 </svg>
 """
@@ -180,61 +176,54 @@ def render_languages_svg(lang_bytes: list[tuple[str, int, str]], updated_at: str
     if total <= 0:
         raise RuntimeError("Total language bytes is zero; refusing to render empty chart.")
 
-    # Show the eight largest languages; group the remainder honestly as Other.
     visible = lang_bytes[:8]
-    visible_total = sum(size for _, size, _ in visible)
+    other_size = total - sum(size for _, size, _ in visible)
     plot_items = list(visible)
-    other_size = total - visible_total
     if other_size > 0:
         plot_items.append(("Other", other_size, "#7CFF6B"))
 
-    bar_x = 28
-    bar_y = 58
-    bar_w = 1044
-    bar_h = 16
-
+    bar_x, bar_y, bar_w, bar_h = 18, 52, 504, 13
     segments = []
-    cur_x = float(bar_x)
+    current_x = float(bar_x)
     for name, size, color in plot_items:
         width = (size / total) * bar_w
         if width > 0:
             segments.append(
-                f'    <rect x="{cur_x:.2f}" y="{bar_y}" width="{width:.2f}" height="{bar_h}" fill="{html.escape(color)}"/>'
+                f'    <rect x="{current_x:.2f}" y="{bar_y}" width="{width:.2f}" height="{bar_h}" fill="{html.escape(color)}"/>'
             )
-        cur_x += width
+        current_x += width
 
     legend_items = []
     for idx, (name, size, color) in enumerate(plot_items):
-        col = idx % 3
-        row = idx // 3
-        lx = 28 + col * 356
-        ly = 103 + row * 29
+        col = idx % 2
+        row = idx // 2
+        x = 18 + col * 266
+        y = 91 + row * 27
         pct = (size / total) * 100
         legend_items.append(
-            f"""  <g transform="translate({lx}, {ly})">
-    <rect x="0" y="-10" width="12" height="12" rx="3" fill="{html.escape(color)}"/>
-    <text x="20" y="0" fill="{PALETTE['text']}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">{html.escape(name)}</text>
-    <text x="328" y="0" text-anchor="end" fill="{PALETTE['muted']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">{pct:.1f}% · {html.escape(format_bytes(size))}</text>
+            f"""  <g transform="translate({x}, {y})">
+    <rect x="0" y="-9" width="9" height="9" rx="2" fill="{html.escape(color)}"/>
+    <text x="15" y="0" fill="{PALETTE['text']}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="10.5" font-weight="600">{html.escape(name)}</text>
+    <text x="247" y="0" text-anchor="end" fill="{PALETTE['muted']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">{pct:.1f}%</text>
   </g>"""
         )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="205" viewBox="0 0 1100 205" role="img" aria-labelledby="title desc">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="540" height="244" viewBox="0 0 540 244" role="img" aria-labelledby="title desc">
   <title id="title">Top Languages by Repository Bytes</title>
   <desc id="desc">Top eight languages plus other, calculated from code bytes across public non-fork repositories owned by {html.escape(USERNAME)}.</desc>
   <defs>
-    <clipPath id="barClip">
-      <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="8"/>
-    </clipPath>
+    <clipPath id="barClip"><rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="6"/></clipPath>
   </defs>
-  <rect width="1100" height="205" rx="12" fill="{PALETTE['bg']}"/>
-  <text x="28" y="34" fill="{PALETTE['blue']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="2">TELEMETRY // TOP LANGUAGES BY CODE BYTES</text>
-  <text x="1072" y="34" text-anchor="end" fill="{PALETTE['subtle']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">UPDATED {html.escape(updated_at)}</text>
+  <rect width="540" height="244" rx="10" fill="{PALETTE['bg']}" stroke="{PALETTE['border']}"/>
+  <text x="18" y="30" fill="{PALETTE['blue']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">LANGUAGES / CODE BYTES</text>
+  <text x="522" y="30" text-anchor="end" fill="{PALETTE['subtle']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">{html.escape(updated_at)}</text>
   <g clip-path="url(#barClip)">
 {chr(10).join(segments)}
   </g>
 {chr(10).join(legend_items)}
 </svg>
 """
+
 
 def render_activity_svg(monthly_counts: list[tuple[str, int]], updated_at: str) -> str:
     max_val = max((c for _, c in monthly_counts), default=1) or 1
