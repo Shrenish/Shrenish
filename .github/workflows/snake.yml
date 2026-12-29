@@ -1,0 +1,49 @@
+name: Generate Contribution Snake
+
+on:
+  schedule:
+    - cron: "17 0 * * *"
+
+  workflow_dispatch:
+
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/snake.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    name: Generate and publish contribution snake
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate light and dark SVG animations
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Shrenish
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          outputs: |
+            dist/github-snake.svg?color_snake=9D7BFF&color_dots=C9D1D9,9D7BFF,FF6AD5,00E5FF,7CFF6B
+            dist/github-snake-dark.svg?color_snake=FF6AD5&color_dots=0D1117,9D7BFF,FF6AD5,00E5FF,7CFF6B
+
+      - name: Publish SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+          jekyll: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
