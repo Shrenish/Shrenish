@@ -206,6 +206,12 @@ I build practical software across full-stack development, Python systems, and ap
   </tr>
 </table>
 
+<p align="center"><sub>FIG. 01 / ZEUS — SEVEN-DISTRICT WORLD MAP</sub></p>
+
+<p align="center">
+  <img src="assets/zeus-schematic.svg" width="100%" alt="Custom architectural schematic showing the seven connected districts in the ZEUS interactive portfolio world" />
+</p>
+
 ### Collaborative work
 
 **AURA — Wearable IoT prototype for sensory-overload support** · <a href="https://github.com/Kaul190905/AURA">Repository</a>
