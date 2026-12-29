@@ -90,6 +90,8 @@ Python, FastAPI, Next.js, ML workflows, LLM APIs, and IoT prototypes.</p>
   />
 </p>
 
+<sub>The streak service shows its tracked total since the account's activity start date; the custom overview reports the rolling 365-day total.</sub>
+
 <sub>Metrics are refreshed by GitHub Actions. Contributions include GitHub-recognized activity and are not equivalent to commits. Language share measures code bytes, not proficiency. See the <a href="docs/stats-methodology.md">statistics methodology</a>.</sub>
 
 ---
