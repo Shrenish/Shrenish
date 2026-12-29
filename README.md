@@ -1,21 +1,78 @@
-# 💫 About Me:
-🔭 I'm Shrenish 👋<br><br>I like building systems that are easy to understand, easy to extend, and hard to break.<br><br>🔭 Working on<br>Turning travel and booking ideas into structured designs that can actually be implemented.<br><br>👯 Happy to collaborate on<br>Backend projects where good architecture saves time later.<br><br>🤝 Hoping to learn more about<br>How real production systems achieve scale, security, and reliability.<br><br>🌱 Currently improving<br>My object-oriented design skills with StarUML and getting comfortable living inside Linux through Manjaro.<br><br>💬 You can ask me about<br>Breaking big, messy requirements into diagrams and clear execution steps.<br><br>⚡ Something true about how I work<br>Before I start coding, I want the blueprint.
+<!--
+  Profile README — Shrenish Saravanan
+  Keep this profile focused on shipped work, engineering interests, and clear contact links.
+-->
 
+<div align="center">
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Shrenish saravanan) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:Shrenishfuture@gmail.com) 
+# Shrenish Saravanan
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=for-the-badge&logo=firebase&logoColor=ffcd34) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![TOR](https://img.shields.io/badge/tor-%237E4798.svg?style=for-the-badge&logo=tor-project&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Shrenish&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Shrenish&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Shrenish&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+### Software Developer · AI Engineer
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Shrenish&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+I build practical software products at the intersection of **full-stack engineering, intelligent systems, and thoughtful user experience**.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-shrenish.is--a.dev-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://shrenish.is-a.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shrenish-saravanan/)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shrenishfuture@gmail.com)
 
-[![](https://visitcount.itsvg.in/api?id=Shrenish&icon=0&color=0)](https://visitcount.itsvg.in)
+</div>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+---
+
+## About
+
+- Building web applications, developer tools, and AI-assisted products.
+- Interested in reliable backend systems, useful automation, and clean interfaces.
+- I like understanding the architecture behind a product—not just making the UI work.
+- Currently pursuing **B.E. Computer Science and Engineering**.
+
+## Featured work
+
+| Project | What it is | Focus |
+|---|---|---|
+| [ZEUS Portfolio](https://github.com/Shrenish/ZEUS-Portfolio) | An interactive, architectural-world portfolio experience. | Next.js · TypeScript · WebGL |
+| [CONVOX](https://github.com/Shrenish/Convox--Spoken_English_tool) | A spoken-English practice platform designed around guided learning. | Python · FastAPI · SQLite |
+| [Scientific Calculator](https://github.com/Shrenish/Modern-Scientific-Calculator-) | A modern calculator focused on scientific and mathematical workflows. | Web engineering · Mathematics |
+| [Spam Identifier](https://github.com/Shrenish/Spam-Identifier-ML-project) | A machine-learning project for classifying spam messages. | Python · Machine Learning |
+
+## Technologies
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Web and backend**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**Data and platforms**
+
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+## Beyond the code
+
+I enjoy exploring generative AI, applied machine learning, product design, and the engineering decisions that make software dependable.
+
+## Get in touch
+
+- Portfolio: [shrenish.is-a.dev](https://shrenish.is-a.dev)
+- LinkedIn: [Shrenish Saravanan](https://www.linkedin.com/in/shrenish-saravanan/)
+- Email: [shrenishfuture@gmail.com](mailto:shrenishfuture@gmail.com)
+
+---
+
+<div align="center">
+  <sub>Building with curiosity. Improving with every iteration.</sub>
+</div>
