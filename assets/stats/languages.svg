@@ -1,50 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="168" viewBox="0 0 1100 168" role="img" aria-labelledby="title desc">
-  <title id="title">Language Distribution by Repository Bytes</title>
-  <desc id="desc">Language breakdown across public non-fork repositories owned by Shrenish.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="205" viewBox="0 0 1100 205" role="img" aria-labelledby="title desc">
+  <title id="title">Top Languages by Repository Bytes</title>
+  <desc id="desc">Top eight languages plus other, calculated from code bytes across public non-fork repositories owned by Shrenish.</desc>
   <defs>
     <clipPath id="barClip">
       <rect x="28" y="58" width="1044" height="16" rx="8"/>
     </clipPath>
   </defs>
-  <rect width="1100" height="168" rx="12" fill="#0D1117"/>
-  <text x="28" y="34" fill="#9D7BFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="2">TELEMETRY // LANGUAGES (PUBLIC NON-FORK REPO BYTES)</text>
-  <text x="1072" y="34" text-anchor="end" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">UPDATED 2026-12-29 15:10 UTC</text>
+  <rect width="1100" height="205" rx="12" fill="#0D1117"/>
+  <text x="28" y="34" fill="#9D7BFF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="2">TELEMETRY // TOP LANGUAGES BY CODE BYTES</text>
+  <text x="1072" y="34" text-anchor="end" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">UPDATED 2026-12-29 16:01 UTC</text>
   <g clip-path="url(#barClip)">
-    <rect x="28.00" y="58" width="607.86" height="16" fill="#FF6AD5"/>
-    <rect x="635.86" y="58" width="231.12" height="16" fill="#00E5FF"/>
-    <rect x="866.98" y="58" width="160.38" height="16" fill="#9D7BFF"/>
-    <rect x="1027.36" y="58" width="31.75" height="16" fill="#FFD166"/>
-    <rect x="1059.12" y="58" width="5.01" height="16" fill="#7CFF6B"/>
-    <rect x="1064.12" y="58" width="7.88" height="16" fill="#9D7BFF"/>
+    <rect x="28.00" y="58" width="611.90" height="16" fill="#FF6AD5"/>
+    <rect x="639.90" y="58" width="228.98" height="16" fill="#00E5FF"/>
+    <rect x="868.88" y="58" width="158.89" height="16" fill="#FFD166"/>
+    <rect x="1027.77" y="58" width="31.46" height="16" fill="#7CFF6B"/>
+    <rect x="1059.23" y="58" width="4.96" height="16" fill="#9D7BFF"/>
+    <rect x="1064.19" y="58" width="3.90" height="16" fill="#FF6AD5"/>
+    <rect x="1068.10" y="58" width="3.12" height="16" fill="#00E5FF"/>
+    <rect x="1071.21" y="58" width="0.79" height="16" fill="#FFD166"/>
   </g>
-  <g transform="translate(28, 102)">
+  <g transform="translate(28, 103)">
     <rect x="0" y="-10" width="12" height="12" rx="3" fill="#FF6AD5"/>
     <text x="20" y="0" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Python</text>
-    <text x="328" y="0" text-anchor="end" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">58.2% · 819.7 KB</text>
+    <text x="328" y="0" text-anchor="end" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">58.6% · 832.9 KB</text>
   </g>
-  <g transform="translate(384, 102)">
+  <g transform="translate(384, 103)">
     <rect x="0" y="-10" width="12" height="12" rx="3" fill="#00E5FF"/>
     <text x="20" y="0" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">TypeScript</text>
-    <text x="328" y="0" text-anchor="end" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">22.1% · 311.7 KB</text>
+    <text x="328" y="0" text-anchor="end" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">21.9% · 311.7 KB</text>
   </g>
-  <g transform="translate(740, 102)">
-    <rect x="0" y="-10" width="12" height="12" rx="3" fill="#9D7BFF"/>
-    <text x="20" y="0" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Jupyter Notebook</text>
-    <text x="328" y="0" text-anchor="end" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">15.4% · 216.3 KB</text>
-  </g>
-  <g transform="translate(28, 134)">
+  <g transform="translate(740, 103)">
     <rect x="0" y="-10" width="12" height="12" rx="3" fill="#FFD166"/>
+    <text x="20" y="0" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Jupyter Notebook</text>
+    <text x="328" y="0" text-anchor="end" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">15.2% · 216.3 KB</text>
+  </g>
+  <g transform="translate(28, 132)">
+    <rect x="0" y="-10" width="12" height="12" rx="3" fill="#7CFF6B"/>
     <text x="20" y="0" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">HTML</text>
     <text x="328" y="0" text-anchor="end" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">3.0% · 42.8 KB</text>
   </g>
-  <g transform="translate(384, 134)">
-    <rect x="0" y="-10" width="12" height="12" rx="3" fill="#7CFF6B"/>
+  <g transform="translate(384, 132)">
+    <rect x="0" y="-10" width="12" height="12" rx="3" fill="#9D7BFF"/>
     <text x="20" y="0" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Makefile</text>
     <text x="328" y="0" text-anchor="end" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">0.5% · 6.8 KB</text>
   </g>
-  <g transform="translate(740, 134)">
-    <rect x="0" y="-10" width="12" height="12" rx="3" fill="#9D7BFF"/>
+  <g transform="translate(740, 132)">
+    <rect x="0" y="-10" width="12" height="12" rx="3" fill="#FF6AD5"/>
     <text x="20" y="0" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">CSS</text>
     <text x="328" y="0" text-anchor="end" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">0.4% · 5.3 KB</text>
+  </g>
+  <g transform="translate(28, 161)">
+    <rect x="0" y="-10" width="12" height="12" rx="3" fill="#00E5FF"/>
+    <text x="20" y="0" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Shell</text>
+    <text x="328" y="0" text-anchor="end" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">0.3% · 4.2 KB</text>
+  </g>
+  <g transform="translate(384, 161)">
+    <rect x="0" y="-10" width="12" height="12" rx="3" fill="#FFD166"/>
+    <text x="20" y="0" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">JavaScript</text>
+    <text x="328" y="0" text-anchor="end" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">0.1% · 1.1 KB</text>
   </g>
 </svg>
