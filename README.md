@@ -1,12 +1,12 @@
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6AD5,32:9D7BFF,68:00E5FF,100:FFD166&height=210&section=header&text=Shrenish&fontSize=58&fontColor=0D1117&fontFamily=JetBrains%20Mono&desc=Builder%20%E2%80%A2%20Problem%20Solver%20%E2%80%A2%20Developer&descSize=17&descColor=0D1117&descAlignY=65&animation=twinkling"
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:FF6AD5,32:9D7BFF,68:00E5FF,100:FFD166&amp;height=210&amp;section=header&amp;text=Shrenish&amp;fontSize=58&amp;fontColor=0D1117&amp;fontFamily=JetBrains%20Mono&amp;desc=Builder%20%E2%80%A2%20Problem%20Solver%20%E2%80%A2%20Developer&amp;descSize=17&amp;descColor=0D1117&amp;descAlignY=65&amp;animation=twinkling"
     width="100%"
     alt="Animated gradient waving banner introducing Shrenish as a builder, problem solver, and developer"
   />
 
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=3500&pause=1100&color=00E5FF&center=true&vCenter=true&width=850&height=42&lines=I+build+across+frontend%2C+backend%2C+and+applied+AI.;Python+services%2C+ML+workflows%2C+and+interactive+web+experiences.;Currently+deepening+system+design+and+reliable+AI+systems.;Open+to+useful+collaboration+and+engineering+conversations."
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=15&amp;duration=3500&amp;pause=1100&amp;color=00E5FF&amp;center=true&amp;vCenter=true&amp;width=850&amp;height=42&amp;lines=I+build+across+frontend%2C+backend%2C+and+applied+AI.;Python+services%2C+ML+workflows%2C+and+interactive+web+experiences.;Currently+deepening+system+design+and+reliable+AI+systems.;Open+to+useful+collaboration+and+engineering+conversations."
     alt="Typing introduction describing my software engineering work, technical interests, and openness to collaboration"
   />
 
@@ -78,12 +78,12 @@ I build practical software across full-stack development, Python systems, and ap
 <p align="center">
   <img
     width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=Shrenish&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=FF6AD5&text_color=C9D1D9&icon_color=00E5FF&ring_color=FFD166&custom_title=Shrenish%20%2F%20GitHub%20Stats"
+    src="https://github-readme-stats.vercel.app/api?username=Shrenish&amp;show_icons=true&amp;include_all_commits=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=FF6AD5&amp;text_color=C9D1D9&amp;icon_color=00E5FF&amp;ring_color=FFD166&amp;custom_title=Shrenish%20%2F%20GitHub%20Stats"
     alt="GitHub statistics for Shrenish, including commits, stars, issues, and pull requests"
   />
   <img
     width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shrenish&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9&card_width=420"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shrenish&amp;layout=compact&amp;langs_count=8&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=00E5FF&amp;text_color=C9D1D9&amp;card_width=420"
     alt="Compact chart of the eight most-used programming languages across Shrenish's public repositories"
   />
 </p>
@@ -91,7 +91,7 @@ I build practical software across full-stack development, Python systems, and ap
 <p align="center">
   <img
     width="68%"
-    src="https://streak-stats.demolab.com?user=Shrenish&hide_border=true&background=0D1117&border=0D1117&ring=9D7BFF&fire=FF6AD5&currStreakLabel=00E5FF&sideLabels=C9D1D9&dates=C9D1D9&currStreakNum=FFD166&sideNums=7CFF6B"
+    src="https://streak-stats.demolab.com?user=Shrenish&amp;hide_border=true&amp;background=0D1117&amp;border=0D1117&amp;ring=9D7BFF&amp;fire=FF6AD5&amp;currStreakLabel=00E5FF&amp;sideLabels=C9D1D9&amp;dates=C9D1D9&amp;currStreakNum=FFD166&amp;sideNums=7CFF6B"
     alt="GitHub contribution streak summary for Shrenish"
   />
 </p>
@@ -112,7 +112,7 @@ I build practical software across full-stack development, Python systems, and ap
 
 <p align="center">
   <img
-    src="https://github-profile-trophy.vercel.app/?username=Shrenish&theme=darkhub&column=7&margin-w=8&margin-h=8&no-frame=true&no-bg=true"
+    src="https://github-profile-trophy.vercel.app/?username=Shrenish&amp;theme=darkhub&amp;column=7&amp;margin-w=8&amp;margin-h=8&amp;no-frame=true&amp;no-bg=true"
     width="100%"
     alt="Seven-column display of Shrenish's GitHub profile trophies and earned activity achievements"
   />
@@ -161,7 +161,7 @@ I build practical software across full-stack development, Python systems, and ap
       <a href="https://github.com/Shrenish/ZEUS-Portfolio">
         <img
           width="100%"
-          src="https://github-readme-stats.vercel.app/api/pin/?username=Shrenish&repo=ZEUS-Portfolio&hide_border=true&bg_color=0D1117&title_color=FF6AD5&text_color=C9D1D9&icon_color=00E5FF"
+          src="https://github-readme-stats.vercel.app/api/pin/?username=Shrenish&amp;repo=ZEUS-Portfolio&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=FF6AD5&amp;text_color=C9D1D9&amp;icon_color=00E5FF"
           alt="GitHub repository card for ZEUS Portfolio"
         />
       </a>
@@ -173,7 +173,7 @@ I build practical software across full-stack development, Python systems, and ap
       <a href="https://github.com/Shrenish/Convox--Spoken_English_tool">
         <img
           width="100%"
-          src="https://github-readme-stats.vercel.app/api/pin/?username=Shrenish&repo=Convox--Spoken_English_tool&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9&icon_color=FF6AD5"
+          src="https://github-readme-stats.vercel.app/api/pin/?username=Shrenish&amp;repo=Convox--Spoken_English_tool&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=00E5FF&amp;text_color=C9D1D9&amp;icon_color=FF6AD5"
           alt="GitHub repository card for CONVOX spoken-English practice platform"
         />
       </a>
@@ -187,7 +187,7 @@ I build practical software across full-stack development, Python systems, and ap
       <a href="https://github.com/Shrenish/Spam-Identifier-ML-project">
         <img
           width="100%"
-          src="https://github-readme-stats.vercel.app/api/pin/?username=Shrenish&repo=Spam-Identifier-ML-project&hide_border=true&bg_color=0D1117&title_color=FFD166&text_color=C9D1D9&icon_color=9D7BFF"
+          src="https://github-readme-stats.vercel.app/api/pin/?username=Shrenish&amp;repo=Spam-Identifier-ML-project&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=FFD166&amp;text_color=C9D1D9&amp;icon_color=9D7BFF"
           alt="GitHub repository card for my independently implemented SMS Spam Identifier"
         />
       </a>
@@ -220,19 +220,19 @@ I contribute to this team project, which combines sensor telemetry, BLE, backend
 
 <p align="center">
   <a href="https://www.linkedin.com/in/shrenish-saravanan/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-9D7BFF?style=for-the-badge&logo=linkedin&logoColor=0D1117" alt="Connect with Shrenish on LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-9D7BFF?style=for-the-badge&amp;logo=linkedin&amp;logoColor=0D1117" alt="Connect with Shrenish on LinkedIn" />
   </a>
   <a href="mailto:shrenishfuture@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Say_Hello-FF6AD5?style=for-the-badge&logo=gmail&logoColor=0D1117" alt="Email Shrenish" />
+    <img src="https://img.shields.io/badge/Email-Say_Hello-FF6AD5?style=for-the-badge&amp;logo=gmail&amp;logoColor=0D1117" alt="Email Shrenish" />
   </a>
   <a href="https://shrenish.is-a.dev">
-    <img src="https://img.shields.io/badge/Portfolio-Explore-00E5FF?style=for-the-badge&logo=vercel&logoColor=0D1117" alt="Explore Shrenish's portfolio" />
+    <img src="https://img.shields.io/badge/Portfolio-Explore-00E5FF?style=for-the-badge&amp;logo=vercel&amp;logoColor=0D1117" alt="Explore Shrenish's portfolio" />
   </a>
 </p>
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6AD5,32:9D7BFF,68:00E5FF,100:FFD166&height=115&section=footer"
+    src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:FF6AD5,32:9D7BFF,68:00E5FF,100:FFD166&amp;height=115&amp;section=footer"
     width="100%"
     alt="Waving footer banner in the same pink, violet, cyan, and amber gradient"
   />
