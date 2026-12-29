@@ -28,25 +28,24 @@ GRAPHQL_URL = "https://api.github.com/graphql"
 OUT_DIR = Path(__file__).resolve().parent.parent / "assets" / "stats"
 
 PALETTE = {
-    "bg": "#0F172A",
-    "card": "#1E293B",
-    "border": "#334155",
-    "text": "#F8FAFC",
-    "muted": "#94A3B8",
-    "subtle": "#64748B",
-    "teal": "#14B8A6",
-    "blue": "#3B82F6",
-    "amber": "#F59E0B",
-    "rose": "#F43F5E",
+    "bg": "#0D1117",
+    "card": "#0D1117",
+    "border": "#9D7BFF",
+    "text": "#C9D1D9",
+    "muted": "#C9D1D9",
+    "subtle": "#C9D1D9",
+    "teal": "#00E5FF",
+    "blue": "#9D7BFF",
+    "amber": "#FFD166",
+    "rose": "#FF6AD5",
 }
 
 LANG_FALLBACK_COLORS = [
-    "#14B8A6",
-    "#3B82F6",
-    "#F59E0B",
-    "#F43F5E",
-    "#8B5CF6",
-    "#10B981",
+    "#FF6AD5",
+    "#00E5FF",
+    "#FFD166",
+    "#7CFF6B",
+    "#9D7BFF",
 ]
 
 QUERY = """
@@ -278,17 +277,14 @@ def main() -> int:
     total_stars = sum(r.get("stargazerCount", 0) for r in orig_repos)
 
     lang_totals: dict[str, int] = defaultdict(int)
-    lang_colors: dict[str, str] = {}
     for repo in orig_repos:
         for edge in repo.get("languages", {}).get("edges", []):
             name = edge["node"]["name"]
             lang_totals[name] += edge["size"]
-            if name not in lang_colors and edge["node"].get("color"):
-                lang_colors[name] = edge["node"]["color"]
 
     sorted_langs = sorted(lang_totals.items(), key=lambda kv: kv[1], reverse=True)
     lang_list = [
-        (name, size, lang_colors.get(name, LANG_FALLBACK_COLORS[i % len(LANG_FALLBACK_COLORS)]))
+        (name, size, LANG_FALLBACK_COLORS[i % len(LANG_FALLBACK_COLORS)])
         for i, (name, size) in enumerate(sorted_langs)
     ]
 
