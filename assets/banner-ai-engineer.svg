@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Shrenish — AI Engineer and Software Developer</title>
+  <desc id="desc">A colorful midnight gradient banner with large white SHRENISH typography, a cyan AI ENGINEER title, and a handcrafted animated orbital signal illustration in magenta, violet, cyan, and amber.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101426"/><stop offset=".42" stop-color="#29204D"/><stop offset=".76" stop-color="#123D52"/><stop offset="1" stop-color="#0B4950"/></linearGradient>
+    <linearGradient id="nameGlow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".65" stop-color="#E9F3FF"/><stop offset="1" stop-color="#BFEAFF"/></linearGradient>
+    <linearGradient id="roleGlow" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#00E5FF"/><stop offset=".54" stop-color="#9D7BFF"/><stop offset="1" stop-color="#FF6AD5"/></linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF6AD5" stop-opacity="0"/><stop offset=".5" stop-color="#00E5FF" stop-opacity=".7"/><stop offset="1" stop-color="#FFD166" stop-opacity="0"/></linearGradient>
+    <radialGradient id="core" cx="45%" cy="35%" r="70%"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".96"/><stop offset=".25" stop-color="#00E5FF" stop-opacity=".9"/><stop offset=".66" stop-color="#9D7BFF" stop-opacity=".58"/><stop offset="1" stop-color="#FF6AD5" stop-opacity=".08"/></radialGradient>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="14"/></filter>
+    <filter id="smallGlow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="5"/></filter>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#CFE5FF" stroke-opacity=".045" stroke-width="1"/></pattern>
+    <clipPath id="clip"><rect x="1" y="1" width="1198" height="258" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="260" fill="url(#bg)"/>
+    <rect width="1200" height="260" fill="url(#grid)"/>
+    <path d="M760 -30L1030 -30L820 290L620 290Z" fill="#9D7BFF" opacity=".075"/>
+    <path d="M970 -20L1220 -20L1040 280L850 280Z" fill="#00E5FF" opacity=".065"/>
+    <ellipse cx="970" cy="125" rx="210" ry="150" fill="#FF6AD5" opacity=".16" filter="url(#softGlow)"/>
+    <ellipse cx="1030" cy="170" rx="180" ry="115" fill="#00E5FF" opacity=".12" filter="url(#softGlow)"/>
+    <ellipse cx="850" cy="65" rx="120" ry="90" fill="#9D7BFF" opacity=".16" filter="url(#softGlow)"/>
+    <path d="M52 47H1148" stroke="#EAF2FF" stroke-opacity=".22"/>
+    <rect x="52" y="22" width="76" height="4" rx="2" fill="#FF6AD5"/>
+    <rect x="136" y="22" width="45" height="4" rx="2" fill="#00E5FF"/>
+    <rect x="189" y="22" width="25" height="4" rx="2" fill="#FFD166"/>
+    <text x="52" y="17" fill="#DDE6F6" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="2">SHRENISH  /  ENGINEERING &amp; APPLIED AI</text>
+    <text x="1148" y="17" text-anchor="end" fill="#E5EAF4" fill-opacity=".78" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="12" letter-spacing="1.8">BUILD  ·  TEST  ·  REFINE</text>
+    <text x="52" y="125" fill="url(#nameGlow)" font-family="Inter, Arial, sans-serif" font-size="75" font-weight="800" letter-spacing="1.5">SHRENISH</text>
+    <rect x="55" y="145" width="218" height="5" rx="2.5" fill="url(#roleGlow)"/>
+    <text x="52" y="190" fill="url(#roleGlow)" font-family="Inter, Arial, sans-serif" font-size="36" font-weight="800" letter-spacing="1.2">AI ENGINEER</text>
+    <text x="55" y="222" fill="#E0E8F4" font-family="Inter, Arial, sans-serif" font-size="18" letter-spacing="1.1">SOFTWARE DEVELOPER  /  APPLIED ML  /  FULL-STACK</text>
+    <g transform="translate(930 139)">
+      <circle r="102" fill="none" stroke="#D9E8FF" stroke-opacity=".12" stroke-width="1" stroke-dasharray="2 8"/>
+      <ellipse rx="178" ry="70" transform="rotate(-24)" fill="none" stroke="#FF6AD5" stroke-opacity=".86" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="310 72 80 660"><animateTransform attributeName="transform" type="rotate" from="-24" to="336" dur="24s" repeatCount="indefinite"/></ellipse>
+      <ellipse rx="150" ry="94" transform="rotate(38)" fill="none" stroke="#9D7BFF" stroke-opacity=".9" stroke-width="3" stroke-linecap="round" stroke-dasharray="230 75 110 650"><animateTransform attributeName="transform" type="rotate" from="38" to="-322" dur="31s" repeatCount="indefinite"/></ellipse>
+      <ellipse rx="112" ry="112" transform="rotate(-57)" fill="none" stroke="#00E5FF" stroke-opacity=".9" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="160 75 90 610"><animateTransform attributeName="transform" type="rotate" from="-57" to="303" dur="27s" repeatCount="indefinite"/></ellipse>
+      <path d="M-185 0C-120 -65 -48 -85 0 -42S124 61 184 0" fill="none" stroke="url(#sweep)" stroke-width="2" stroke-linecap="round" opacity=".7"><animate attributeName="stroke-dasharray" values="20 460;180 300;20 460" dur="7s" repeatCount="indefinite"/></path>
+      <circle r="50" fill="#0D172E" fill-opacity=".88" stroke="#EAF2FF" stroke-opacity=".35" stroke-width="1.5"/>
+      <circle r="38" fill="url(#core)" opacity=".85" filter="url(#smallGlow)"/>
+      <circle r="28" fill="#111A34" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="1.2"/>
+      <path d="M-17 4C-17 -12 -7 -20 1 -20C12 -20 18 -11 18 0C18 12 8 19 -2 19C-11 19 -17 13 -17 4Z" fill="none" stroke="#00E5FF" stroke-width="3" stroke-linecap="round"/>
+      <path d="M-8 -2L-1 -9L6 -2L13 -9" fill="none" stroke="#FF6AD5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-7 8H8" stroke="#FFD166" stroke-width="3" stroke-linecap="round"/>
+      <g>
+        <circle cx="-151" cy="-41" r="7" fill="#FF6AD5"><animate attributeName="r" values="6;9;6" dur="2.4s" repeatCount="indefinite"/></circle>
+        <circle cx="132" cy="-74" r="6" fill="#00E5FF"><animate attributeName="r" values="5;8;5" dur="2.8s" repeatCount="indefinite"/></circle>
+        <circle cx="166" cy="39" r="6" fill="#FFD166"><animate attributeName="r" values="5;8;5" dur="3.1s" repeatCount="indefinite"/></circle>
+        <circle cx="-105" cy="82" r="5" fill="#9D7BFF"><animate attributeName="r" values="4;7;4" dur="2.6s" repeatCount="indefinite"/></circle>
+      </g>
+    </g>
+    <g opacity=".95">
+      <rect x="1090" y="211" width="9" height="9" rx="2" fill="#FF6AD5"/>
+      <rect x="1107" y="211" width="9" height="9" rx="2" fill="#9D7BFF"/>
+      <rect x="1124" y="211" width="9" height="9" rx="2" fill="#00E5FF"/>
+      <rect x="1141" y="211" width="9" height="9" rx="2" fill="#FFD166"/>
+    </g>
+    <text x="1148" y="239" text-anchor="end" fill="#E0E8F4" fill-opacity=".78" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.2">SYSTEMS  /  MODELS  /  PRODUCTS</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="258" rx="18" fill="none" stroke="#DCE7F8" stroke-opacity=".35" stroke-width="1.5"/>
+</svg>
