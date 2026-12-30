@@ -140,29 +140,29 @@ def render_overview_svg(
     updated_at: str,
 ) -> str:
     metrics = [
-        ("CONTRIBUTIONS / LAST 365 DAYS", f"{contributions_365:,}", "GitHub-recognized contributions", PALETTE["teal"]),
-        ("PUBLIC REPOSITORIES", f"{total_public_repos:,}", f"{original_public_repos} original  /  {total_public_repos - original_public_repos} forks", PALETTE["blue"]),
-        ("PUBLIC STARS", f"{total_stars:,}", "Across original public repositories", PALETTE["amber"]),
+        ("CONTRIBUTIONS / 365D", f"{contributions_365:,}", "GitHub contributions", PALETTE["teal"]),
+        ("PUBLIC REPOSITORIES", f"{total_public_repos:,}", f"{original_public_repos} original / {total_public_repos - original_public_repos} forks", PALETTE["blue"]),
+        ("PUBLIC STARS", f"{total_stars:,}", "Across original public repos", PALETTE["amber"]),
         ("FOLLOWERS", f"{followers:,}", "GitHub profile followers", PALETTE["rose"]),
     ]
     cards = []
     for idx, (label, value, sub, color) in enumerate(metrics):
-        x = 28 + idx * 268
+        x = 24 + idx * 286
         cards.append(
-            f"""  <g transform="translate({x}, 82)">
-    <rect width="246" height="148" rx="10" fill="#111922" stroke="{color}" stroke-width="1.8"/>
-    <rect width="5" height="148" rx="2.5" fill="{color}"/>
-    <text x="19" y="34" fill="{PALETTE['muted']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" letter-spacing=".6">{html.escape(label)}</text>
-    <text x="19" y="96" fill="{PALETTE['text']}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="53" font-weight="800">{html.escape(value)}</text>
-    <text x="19" y="126" fill="{PALETTE['subtle']}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14">{html.escape(sub)}</text>
+            f"""  <g transform="translate({x}, 64)">
+    <rect width="270" height="132" rx="9" fill="#111922" stroke="{color}" stroke-width="1.6"/>
+    <rect width="5" height="132" rx="2.5" fill="{color}"/>
+    <text x="18" y="30" fill="{PALETTE['muted']}" font-family="Arial, sans-serif" font-size="15" font-weight="700">{html.escape(label)}</text>
+    <text x="18" y="88" fill="{PALETTE['text']}" font-family="Arial, sans-serif" font-size="52" font-weight="800">{html.escape(value)}</text>
+    <text x="18" y="115" fill="{PALETTE['subtle']}" font-family="Arial, sans-serif" font-size="14">{html.escape(sub)}</text>
   </g>"""
         )
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="260" viewBox="0 0 1160 260" role="img" aria-labelledby="title desc">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="220" viewBox="0 0 1160 220" role="img" aria-labelledby="title desc">
   <title id="title">GitHub Overview Metrics for {html.escape(USERNAME)}</title>
   <desc id="desc">365-day contributions: {contributions_365}, public repositories: {total_public_repos}, public stars: {total_stars}, followers: {followers}.</desc>
-  <rect width="1160" height="260" rx="13" fill="{PALETTE['bg']}" stroke="{PALETTE['border']}" stroke-width="1.5"/>
-  <text x="28" y="45" fill="{PALETTE['teal']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" letter-spacing="1.5">GITHUB OVERVIEW</text>
-  <text x="1132" y="45" text-anchor="end" fill="{PALETTE['subtle']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">{html.escape(updated_at)}</text>
+  <rect width="1160" height="220" rx="12" fill="{PALETTE['bg']}" stroke="{PALETTE['border']}" stroke-width="1.5"/>
+  <text x="24" y="36" fill="{PALETTE['teal']}" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="1">GITHUB OVERVIEW</text>
+  <text x="1136" y="36" text-anchor="end" fill="{PALETTE['subtle']}" font-family="Arial, sans-serif" font-size="12">{html.escape(updated_at)}</text>
 {chr(10).join(cards)}
 </svg>
 """
@@ -179,7 +179,7 @@ def render_languages_svg(lang_bytes: list[tuple[str, int, str]], updated_at: str
     if other_size > 0:
         plot_items.append(("Other", other_size, "#7CFF6B"))
 
-    bar_x, bar_y, bar_w, bar_h = 30, 83, 1100, 28
+    bar_x, bar_y, bar_w, bar_h = 28, 72, 1104, 22
     segments = []
     current_x = float(bar_x)
     for name, size, color in plot_items:
@@ -192,28 +192,26 @@ def render_languages_svg(lang_bytes: list[tuple[str, int, str]], updated_at: str
 
     legend_items = []
     for idx, (name, size, color) in enumerate(plot_items):
-        col = idx % 3
-        row = idx // 3
-        x = 34 + col * 372
-        y = 165 + row * 55
+        col = idx % 4
+        row = idx // 4
+        x = 34 + col * 282
+        y = 154 + row * 62
         pct = (size / total) * 100
         legend_items.append(
             f"""  <g transform="translate({x}, {y})">
-    <rect x="0" y="-17" width="17" height="17" rx="4" fill="{html.escape(color)}"/>
-    <text x="29" y="0" fill="{PALETTE['text']}" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="700">{html.escape(name)}</text>
-    <text x="330" y="0" text-anchor="end" fill="{PALETTE['muted']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19">{pct:.1f}%</text>
+    <rect x="0" y="-16" width="15" height="15" rx="3" fill="{html.escape(color)}"/>
+    <text x="24" y="0" fill="{PALETTE['text']}" font-family="Arial, sans-serif" font-size="18" font-weight="700">{html.escape(name)}</text>
+    <text x="248" y="0" text-anchor="end" fill="{PALETTE['muted']}" font-family="Arial, sans-serif" font-size="17">{pct:.1f}%</text>
   </g>"""
         )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="345" viewBox="0 0 1160 345" role="img" aria-labelledby="title desc">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="285" viewBox="0 0 1160 285" role="img" aria-labelledby="title desc">
   <title id="title">Top Languages by Repository Bytes</title>
   <desc id="desc">Top eight languages plus other, calculated from code bytes across public non-fork repositories owned by {html.escape(USERNAME)}.</desc>
-  <defs>
-    <clipPath id="barClip"><rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="8"/></clipPath>
-  </defs>
-  <rect width="1160" height="345" rx="13" fill="{PALETTE['bg']}" stroke="{PALETTE['border']}" stroke-width="1.5"/>
-  <text x="30" y="47" fill="{PALETTE['blue']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" letter-spacing="1.5">LANGUAGES BY CODE SIZE</text>
-  <text x="1130" y="47" text-anchor="end" fill="{PALETTE['subtle']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">{html.escape(updated_at)}</text>
+  <defs><clipPath id="barClip"><rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="7"/></clipPath></defs>
+  <rect width="1160" height="285" rx="12" fill="{PALETTE['bg']}" stroke="{PALETTE['border']}" stroke-width="1.5"/>
+  <text x="28" y="38" fill="{PALETTE['blue']}" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="1">LANGUAGES / CODE BYTES</text>
+  <text x="1132" y="38" text-anchor="end" fill="{PALETTE['subtle']}" font-family="Arial, sans-serif" font-size="12">{html.escape(updated_at)}</text>
   <g clip-path="url(#barClip)">
 {chr(10).join(segments)}
   </g>
@@ -225,30 +223,28 @@ def render_languages_svg(lang_bytes: list[tuple[str, int, str]], updated_at: str
 def render_activity_svg(monthly_counts: list[tuple[str, int]], updated_at: str) -> str:
     max_val = max((c for _, c in monthly_counts), default=1) or 1
     bars = []
-    chart_bottom = 286
-    max_bar_h = 170
-    chart_left = 54
-    step = 88
+    chart_bottom = 222
+    max_bar_h = 126
     for idx, (label, count) in enumerate(monthly_counts):
-        x = chart_left + idx * step
+        x = 42 + idx * 92
         bar_h = max(5, int((count / max_val) * max_bar_h)) if count > 0 else 3
         y = chart_bottom - bar_h
         color = PALETTE["teal"] if count >= max_val * 0.65 else (PALETTE["blue"] if count > 0 else PALETTE["border"])
         bars.append(
             f"""  <g>
-    <rect x="{x}" y="{y}" width="54" height="{bar_h}" rx="5" fill="{color}"/>
-    <text x="{x + 27}" y="{y - 12}" text-anchor="middle" fill="{PALETTE['text']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" font-weight="700">{count}</text>
-    <text x="{x + 27}" y="322" text-anchor="middle" fill="{PALETTE['muted']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17">{html.escape(label)}</text>
+    <rect x="{x}" y="{y}" width="56" height="{bar_h}" rx="5" fill="{color}"/>
+    <text x="{x + 28}" y="{y - 10}" text-anchor="middle" fill="{PALETTE['text']}" font-family="Arial, sans-serif" font-size="16" font-weight="700">{count}</text>
+    <text x="{x + 28}" y="258" text-anchor="middle" fill="{PALETTE['muted']}" font-family="Arial, sans-serif" font-size="16">{html.escape(label)}</text>
   </g>"""
         )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="360" viewBox="0 0 1160 360" role="img" aria-labelledby="title desc">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="285" viewBox="0 0 1160 285" role="img" aria-labelledby="title desc">
   <title id="title">12-Month Contribution Rhythm for {html.escape(USERNAME)}</title>
   <desc id="desc">Monthly GitHub contribution counts over the last 12 months.</desc>
-  <rect width="1160" height="360" rx="13" fill="{PALETTE['bg']}" stroke="{PALETTE['border']}" stroke-width="1.5"/>
-  <text x="30" y="47" fill="{PALETTE['amber']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="19" font-weight="700" letter-spacing="1.5">CONTRIBUTION RHYTHM / LAST 12 MONTHS</text>
-  <text x="1130" y="47" text-anchor="end" fill="{PALETTE['subtle']}" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">{html.escape(updated_at)}</text>
-  <line x1="30" y1="{chart_bottom}" x2="1130" y2="{chart_bottom}" stroke="{PALETTE['border']}" stroke-width="1.5"/>
+  <rect width="1160" height="285" rx="12" fill="{PALETTE['bg']}" stroke="{PALETTE['border']}" stroke-width="1.5"/>
+  <text x="28" y="38" fill="{PALETTE['amber']}" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="1">CONTRIBUTION RHYTHM / 12 MONTHS</text>
+  <text x="1132" y="38" text-anchor="end" fill="{PALETTE['subtle']}" font-family="Arial, sans-serif" font-size="12">{html.escape(updated_at)}</text>
+  <line x1="28" y1="{chart_bottom}" x2="1132" y2="{chart_bottom}" stroke="{PALETTE['border']}" stroke-width="1.5"/>
 {chr(10).join(bars)}
 </svg>
 """
