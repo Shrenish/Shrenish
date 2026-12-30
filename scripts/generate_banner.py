@@ -10,7 +10,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "assets" / "banner-ai-engineer.gif"
-WIDTH, HEIGHT, FRAME_COUNT = 1100, 240, 16
+WIDTH, HEIGHT, FRAME_COUNT = 1100, 240, 6
 
 PINK = (255, 91, 180)
 VIOLET = (156, 117, 255)
@@ -71,9 +71,9 @@ def render_frame(frame: int):
     glow = Image.new("RGBA", (WIDTH, HEIGHT), (0, 0, 0, 0))
     glow_draw = ImageDraw.Draw(glow)
     light_sources = [
-        (820 + 18 * sin(phase), 80 + 10 * cos(phase), 210, (255, 73, 171, 76)),
-        (930 + 14 * cos(phase * 1.2), 165 + 9 * sin(phase), 190, (0, 224, 235, 82)),
-        (705 + 10 * sin(phase), 190, 150, (151, 105, 255, 62)),
+        (820, 80, 210, (255, 73, 171, 76)),
+        (930, 165, 190, (0, 224, 235, 82)),
+        (705, 190, 150, (151, 105, 255, 62)),
     ]
     for x, y, radius, color in light_sources:
         glow_draw.ellipse((x - radius, y - radius, x + radius, y + radius), fill=color)
@@ -134,18 +134,21 @@ def render_frame(frame: int):
         (1060, 226), "SYSTEMS / MODELS / PRODUCTS",
         font=F_MICRO, fill=(208, 217, 235, 180), anchor="ra",
     )
-    return image.convert("RGB").quantize(colors=128, method=Image.Quantize.MEDIANCUT)
+    return image.convert("RGB")
 
 
 def main():
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
-    frames = [render_frame(index) for index in range(FRAME_COUNT)]
+    rgb_frames = [render_frame(index) for index in range(FRAME_COUNT)]
+    rgb_frames = [frame.resize((600, 131), Image.Resampling.LANCZOS) for frame in rgb_frames]
+    palette = rgb_frames[0].quantize(colors=32, method=Image.Quantize.MEDIANCUT)
+    frames = [frame.quantize(palette=palette, dither=Image.Dither.NONE) for frame in rgb_frames]
     frames[0].save(
         OUTPUT,
         format="GIF",
         save_all=True,
         append_images=frames[1:],
-        duration=110,
+        duration=220,
         loop=0,
         optimize=True,
         disposal=2,
@@ -153,7 +156,7 @@ def main():
     check = Image.open(OUTPUT)
     check.verify()
     check = Image.open(OUTPUT)
-    if check.size != (WIDTH, HEIGHT) or check.n_frames != FRAME_COUNT:
+    if check.size != (600, 131) or check.n_frames != FRAME_COUNT:
         raise RuntimeError(f"Unexpected banner output: {check.size}, {check.n_frames} frames")
     print(f"Generated {OUTPUT} ({OUTPUT.stat().st_size} bytes, {check.n_frames} frames)")
 
