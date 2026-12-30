@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner-ai-engineer.svg" width="100%" alt="Colorful animated Shrenish AI Engineer banner with a clear editorial name and role lockup and an abstract orbital signal illustration"/>
+  <img src="assets/banner-ai-engineer-v2.svg" width="100%" alt="New animated Shrenish AI Engineer banner with a glass prism, flowing spectrum ribbons, and vivid cyan, violet, magenta, and amber motion"/>
 </div>
 
 <table width="100%">
@@ -9,7 +9,7 @@
       <p>I build software across applied machine learning, backend systems, and interactive web products. I enjoy taking a problem from its first workable idea through implementation, testing, and refinement.</p>
       <p><strong>What I work on</strong><br/>Applied ML and AI workflows · LLM-enabled applications · APIs and backend services · Product interfaces</p>
       <p><strong>Currently exploring</strong><br/>Model evaluation · Local and hosted LLMs · Practical AI product design</p>
-      <p><strong>Based in</strong><br/>Chennai, India · B.E. Computer Science &amp; Engineering (2023–2027)</p>
+      <p><strong>Based in</strong><br/>Chennai, India</p>
     </td>
     <td width="38%" valign="middle" align="center">
       <h2>FIND ME</h2>
@@ -122,18 +122,7 @@
 <p align="center"><img src="assets/stats/languages.svg" width="100%" alt="Top programming languages by code bytes across original public repositories"/></p>
 <p><sub>Metrics refresh automatically. Language percentages describe repository code size, not proficiency.</sub></p>
 
----
 
-## EXPERIENCE &amp; EDUCATION
-
-**Future Interns** — Prompt Engineering / AI &amp; Content Intern · Remote · Jun–Sep 2025  
-Worked with AI-assisted web experiences, prompt workflows, interface design, and automation tools.
-
-**Broadbil Solutions** — Software Testing Intern · Remote · Jun 2025
-
-**B.E. Computer Science &amp; Engineering** — Agni College of Technology · 2023–2027
-
----
 
 <div align="center">
   <p><strong>Interested in useful software, thoughtful engineering, and practical AI.</strong></p>
