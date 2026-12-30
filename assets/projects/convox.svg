@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
-<title id="title">CONVOX — Practice conversations. Review the thinking behind them.</title>
-<desc id="desc">Scenario-based spoken-English practice with a separate 14-dimension evaluation flow. Technologies: FASTAPI   /   NEXT.JS   /   SQLITE   /   SPEECH + LLM APIS.</desc>
-<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#C9D1D9" stroke-opacity=".055"/></pattern><linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00E5FF"/><stop offset="1" stop-color="#0D1117" stop-opacity="0"/></linearGradient></defs>
-<rect width="1200" height="340" rx="14" fill="#0D1117" stroke="#344454" stroke-width="2"/>
-<rect width="1200" height="340" rx="14" fill="url(#grid)"/>
-<rect x="0" y="0" width="8" height="340" rx="4" fill="#00E5FF"/>
-<text x="52" y="58" fill="#00E5FF" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="2">02 / AI · FULL-STACK APPLICATION</text>
-<text x="48" y="142" fill="#F0F4F7" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="800" letter-spacing=".5">CONVOX</text>
-<path d="M52 165H660" stroke="url(#fade)" stroke-width="3"/>
-<text x="52" y="211" fill="#C9D1D9" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700">Practice conversations. Review the thinking behind them.</text>
-<text x="52" y="252" fill="#C9D1D9" font-family="Arial, Helvetica, sans-serif" font-size="21">Scenario-based spoken-English practice with a separate 14-dimension evaluation flow.</text>
-<text x="52" y="305" fill="#FFD166" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="600" letter-spacing=".5">FASTAPI   /   NEXT.JS   /   SQLITE   /   SPEECH + LLM APIS</text>
-<path d="M745 52V288" stroke="#344454" stroke-width="1"/>
-<g transform="translate(960 168)" fill="none" stroke="#00E5FF" stroke-linecap="round" stroke-width="6"><path d="M-120 -12V12"/><path d="M-100 -36.11225057886929V36.11225057886929"/><path d="M-80 -46.95485503914541V46.95485503914541"/><path d="M-60 -38.56082478633226V38.56082478633226"/><path d="M-40 -15.549629521081066V15.549629521081066"/><path d="M-20 -33.41502618299516V33.41502618299516"/><path d="M0 -46.59439381786957V46.59439381786957"/><path d="M20 -40.735498634893645V40.735498634893645"/><path d="M40 -19.06265457646451V19.06265457646451"/><path d="M60 -30.49696589800258V30.49696589800258"/><path d="M80 -45.87718852110202V45.87718852110202"/><path d="M100 -42.613846467503784V42.613846467503784"/><path d="M120 -22.502848172777913V22.502848172777913"/><path d="M-140 0H140" opacity=".25" stroke-width="2"/></g>
-<text x="1140" y="316" text-anchor="end" fill="#758697" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.5">SHRENISH / SELECTED WORK</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="255" viewBox="0 0 1200 255" role="img" aria-labelledby="title desc">
+<title id="title">CONVOX — Voice-first spoken-English practice.</title>
+<desc id="desc">Scenario conversations paired with a separate 14-dimension evaluation flow. Technologies: FASTAPI  /  NEXT.JS  /  SQLITE  /  SPEECH + LLM APIS.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#C9D1D9" stroke-opacity=".05"/></pattern><linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00E5FF"/><stop offset="1" stop-color="#0D1117" stop-opacity="0"/></linearGradient></defs>
+<rect width="1200" height="255" rx="12" fill="#0D1117" stroke="#344454" stroke-width="2"/>
+<rect width="1200" height="255" rx="12" fill="url(#grid)"/>
+<rect width="6" height="255" rx="3" fill="#00E5FF"/>
+<text x="42" y="43" fill="#00E5FF" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="1.2">02 / AI · FULL-STACK APPLICATION</text>
+<text x="40" y="112" fill="#F1F5F8" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="800">CONVOX</text>
+<path d="M42 130H720" stroke="url(#edge)" stroke-width="2.5"/>
+<text x="42" y="166" fill="#F1F5F8" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700">Voice-first spoken-English practice.</text>
+<text x="42" y="199" fill="#C9D1D9" font-family="Arial,Helvetica,sans-serif" font-size="21">Scenario conversations paired with a separate 14-dimension evaluation flow.</text>
+<text x="42" y="235" fill="#FFD166" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="600">FASTAPI  /  NEXT.JS  /  SQLITE  /  SPEECH + LLM APIS</text>
+<path d="M790 36V220" stroke="#344454" stroke-width="1"/>
+<g transform="translate(1000 130)" fill="none" stroke="#00E5FF" stroke-width="5" stroke-linecap="round"><path d="M-120 -9V9"/><path d="M-100 -29.449162800700023V29.449162800700023"/><path d="M-80 -38.92484959812163V38.92484959812163"/><path d="M-60 -32.342195906637635V32.342195906637635"/><path d="M-40 -13.233600241796015V13.233600241796015"/><path d="M-20 -26.146839562270312V26.146839562270312"/><path d="M0 -38.32590352995291V38.32590352995291"/><path d="M20 -34.76803480279776V34.76803480279776"/><path d="M40 -17.382464945967776V17.382464945967776"/><path d="M60 -22.50132221341853V22.50132221341853"/><path d="M80 -37.13999930324216V37.13999930324216"/><path d="M100 -36.67812630718021V36.67812630718021"/><path d="M120 -21.363554557252698V21.363554557252698"/><path d="M-140 0H140" opacity=".3" stroke-width="2"/></g>
+<text x="1152" y="239" text-anchor="end" fill="#758697" font-family="ui-monospace,Consolas,monospace" font-size="10" letter-spacing="1">SHRENISH / SELECTED WORK</text>
 </svg>
