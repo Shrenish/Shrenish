@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner-ai-engineer.gif" width="100%" alt="Colorful animated Shrenish AI Engineer banner with an editorial name and role lockup and an abstract animated signal illustration"/>
+  <img src="assets/banner-ai-engineer.svg" width="100%" alt="Colorful animated Shrenish AI Engineer banner with a clear editorial name and role lockup and an abstract orbital signal illustration"/>
 </div>
 
 <table width="100%">
