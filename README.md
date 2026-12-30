@@ -1,6 +1,6 @@
 <div align="center">
   <img
-    src="assets/header-ai.svg"
+    src="assets/banner-ai-engineer.gif"
     width="100%"
     alt="Animated Shrenish AI Engineer banner with large typography and a subtle data to model to API to product system map"
   />
