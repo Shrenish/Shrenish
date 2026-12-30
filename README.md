@@ -1,7 +1,7 @@
 <div align="center">
   <img
     src="assets/banner-ai-engineer.gif"
-    width="100%"
+    width="94%"
     alt="Animated Shrenish AI Engineer banner with large typography and a subtle data to model to API to product system map"
   />
 </div>
@@ -35,7 +35,7 @@ Chennai, India · B.E. Computer Science & Engineering</p>
 <p><sub>PROJECT NOTES / SIX BUILDS ACROSS AI, FULL-STACK, IOT, AND PYTHON</sub></p>
 
 <a href="https://github.com/Shrenish/ZEUS-Portfolio">
-  <img src="assets/projects/zeus.svg" width="100%" alt="ZEUS — flagship interactive 3D portfolio with seven connected districts"/>
+  <img src="assets/projects/zeus.svg" width="94%" alt="ZEUS — flagship interactive 3D portfolio with seven connected districts"/>
 </a>
 
 ## ZEUS — Interactive 3D Portfolio
@@ -47,7 +47,7 @@ A seven-district 3D portfolio world built with Next.js, TypeScript, Three.js, an
 ---
 
 <a href="https://github.com/Shrenish/Convox--Spoken_English_tool">
-  <img src="assets/projects/convox.svg" width="100%" alt="CONVOX — AI-powered spoken-English practice with scenario conversations and 14-dimension evaluation"/>
+  <img src="assets/projects/convox.svg" width="94%" alt="CONVOX — AI-powered spoken-English practice with scenario conversations and 14-dimension evaluation"/>
 </a>
 
 ## CONVOX — AI + Full-Stack Application
@@ -59,7 +59,7 @@ A spoken-English practice platform with scenario conversations, a FastAPI backen
 ---
 
 <a href="https://github.com/Kaul190905/AURA">
-  <img src="assets/projects/aura.svg" width="100%" alt="AURA — collaborative wearable IoT prototype; Shrenish is a contributor"/>
+  <img src="assets/projects/aura.svg" width="94%" alt="AURA — collaborative wearable IoT prototype; Shrenish is a contributor"/>
 </a>
 
 ## AURA — Collaborative Wearable IoT Prototype
@@ -71,7 +71,7 @@ I contribute to this team project exploring sensory-overload support through sen
 ---
 
 <a href="https://github.com/Shrenish/Spam-Identifier-ML-project">
-  <img src="assets/projects/spam-identifier.svg" width="100%" alt="SMS Spam Identifier — independently implemented CountVectorizer and Multinomial Naive Bayes classification notebook"/>
+  <img src="assets/projects/spam-identifier.svg" width="94%" alt="SMS Spam Identifier — independently implemented CountVectorizer and Multinomial Naive Bayes classification notebook"/>
 </a>
 
 ## SMS Spam Identifier — Independent ML Implementation
@@ -83,7 +83,7 @@ My own implementation of the SMS classification workflow: text preprocessing, Co
 ---
 
 <a href="https://github.com/Shrenish/Spam-Manager-Project">
-  <img src="assets/projects/spam-manager.svg" width="100%" alt="Spam Manager — Python CLI detection system combining normalized message signatures, Naive Bayes, and SQLite feedback"/>
+  <img src="assets/projects/spam-manager.svg" width="94%" alt="Spam Manager — Python CLI detection system combining normalized message signatures, Naive Bayes, and SQLite feedback"/>
 </a>
 
 ## Spam Manager — Python Detection System
@@ -95,7 +95,7 @@ A separate CLI detector that combines normalized message signatures, Naive Bayes
 ---
 
 <a href="https://github.com/Shrenish/Modern-Scientific-Calculator-">
-  <img src="assets/projects/scientific-calculator.svg" width="100%" alt="Scientific Calculator — Python and Tkinter desktop math application with graphing, matrices, local solving, and statistics"/>
+  <img src="assets/projects/scientific-calculator.svg" width="94%" alt="Scientific Calculator — Python and Tkinter desktop math application with graphing, matrices, local solving, and statistics"/>
 </a>
 
 ## Scientific Calculator — Desktop Application
@@ -111,7 +111,7 @@ A Python/Tkinter math workspace with scientific and programmer calculations, gra
 <p align="center">
   <a href="https://skillicons.dev">
     <img
-      src="https://skillicons.dev/icons?i=py,js,ts,java,react,nextjs,fastapi,pytorch,sklearn,git,docker,githubactions,linux,supabase,firebase,figma&amp;perline=8&amp;size=56&amp;theme=dark"
+      src="https://skillicons.dev/icons?i=py,js,ts,java,react,nextjs,fastapi,pytorch,sklearn,git,docker,githubactions,linux,supabase,firebase,figma&amp;perline=8&amp;size=44&amp;theme=dark"
       alt="Python, JavaScript, TypeScript, Java, React, Next.js, FastAPI, PyTorch, scikit-learn, Git, Docker, GitHub Actions, Linux, Supabase, Firebase and Figma icons"
     />
   </a>
@@ -124,24 +124,24 @@ A Python/Tkinter math workspace with scientific and programmer calculations, gra
 <p align="center">
   <img
     src="assets/stats/overview.svg"
-    width="100%"
-    alt="Large-format GitHub profile metrics: contributions over the last 365 days, public repositories, public stars, and followers"
+    width="94%"
+    alt="GitHub profile metrics: contributions over the last 365 days, public repositories, public stars, and followers"
   />
 </p>
 
 <p align="center">
   <img
     src="assets/stats/languages.svg"
-    width="100%"
-    alt="Large-format chart showing the top eight programming languages and remaining code-byte share across original public repositories"
+    width="94%"
+    alt="Chart showing the top eight programming languages and remaining code-byte share across original public repositories"
   />
 </p>
 
 <p align="center">
   <img
     src="assets/stats/activity.svg"
-    width="100%"
-    alt="Large-format bar chart showing GitHub contributions by month over the last 12 months"
+    width="94%"
+    alt="Bar chart showing GitHub contributions by month over the last 12 months"
   />
 </p>
 
