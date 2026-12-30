@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-labelledby="title desc">
-  <title id="title">CONVOX — AI Spoken-English Practice</title>
-  <desc id="desc">Project card for CONVOX, a voice-first spoken-English practice application using Next.js, FastAPI, SQLite, speech services, and a 14-dimension evaluation framework.</desc>
-  <rect width="1100" height="300" rx="16" fill="#0D1117" stroke="#00E5FF"/>
-  <rect width="1100" height="5" rx="2.5" fill="#00E5FF"/>
-  <path d="M740 40V260M780 40V260M820 40V260M860 40V260M900 40V260M940 40V260M980 40V260" stroke="#00E5FF" stroke-opacity=".12"/>
-  <text x="42" y="54" fill="#00E5FF" font-family="monospace" font-size="15" font-weight="700" letter-spacing="3">02 / AI + FULL STACK</text>
-  <text x="42" y="120" fill="#C9D1D9" font-family="Arial, sans-serif" font-size="52" font-weight="700">CONVOX</text>
-  <text x="44" y="158" fill="#9D7BFF" font-family="monospace" font-size="16" letter-spacing="2">VOICE-FIRST LEARNING PLATFORM</text>
-  <text x="44" y="205" fill="#C9D1D9" font-family="Arial, sans-serif" font-size="19">Scenario conversations with evidence-linked, 14-dimension feedback.</text>
-  <text x="44" y="242" fill="#FFD166" font-family="monospace" font-size="14">FASTAPI  /  NEXT.JS  /  SQLITE  /  SPEECH APIs</text>
-  <g transform="translate(875 150)" fill="none" stroke="#00E5FF" stroke-width="4" stroke-linecap="round">
-    <path d="M-115 0V-18M-94 0V-43M-73 0V-26M-52 0V-66M-31 0V-34M-10 0V-80M11 0V-48M32 0V-62M53 0V-27M74 0V-50M95 0V-19"/>
-    <path d="M-125 0H125" stroke="#9D7BFF" stroke-width="1" stroke-opacity=".5"/>
-  </g>
-  <text x="1055" y="270" text-anchor="end" fill="#C9D1D9" opacity=".6" font-family="monospace" font-size="11" letter-spacing="2">SHRENISH / 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">CONVOX — Practice conversations. Review the thinking behind them.</title>
+<desc id="desc">Scenario-based spoken-English practice with a separate 14-dimension evaluation flow. Technologies: FASTAPI   /   NEXT.JS   /   SQLITE   /   SPEECH + LLM APIS.</desc>
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#C9D1D9" stroke-opacity=".055"/></pattern><linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#00E5FF"/><stop offset="1" stop-color="#0D1117" stop-opacity="0"/></linearGradient></defs>
+<rect width="1200" height="340" rx="14" fill="#0D1117" stroke="#344454" stroke-width="2"/>
+<rect width="1200" height="340" rx="14" fill="url(#grid)"/>
+<rect x="0" y="0" width="8" height="340" rx="4" fill="#00E5FF"/>
+<text x="52" y="58" fill="#00E5FF" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="2">02 / AI · FULL-STACK APPLICATION</text>
+<text x="48" y="142" fill="#F0F4F7" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="800" letter-spacing=".5">CONVOX</text>
+<path d="M52 165H660" stroke="url(#fade)" stroke-width="3"/>
+<text x="52" y="211" fill="#C9D1D9" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700">Practice conversations. Review the thinking behind them.</text>
+<text x="52" y="252" fill="#C9D1D9" font-family="Arial, Helvetica, sans-serif" font-size="21">Scenario-based spoken-English practice with a separate 14-dimension evaluation flow.</text>
+<text x="52" y="305" fill="#FFD166" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="600" letter-spacing=".5">FASTAPI   /   NEXT.JS   /   SQLITE   /   SPEECH + LLM APIS</text>
+<path d="M745 52V288" stroke="#344454" stroke-width="1"/>
+<g transform="translate(960 168)" fill="none" stroke="#00E5FF" stroke-linecap="round" stroke-width="6"><path d="M-120 -12V12"/><path d="M-100 -36.11225057886929V36.11225057886929"/><path d="M-80 -46.95485503914541V46.95485503914541"/><path d="M-60 -38.56082478633226V38.56082478633226"/><path d="M-40 -15.549629521081066V15.549629521081066"/><path d="M-20 -33.41502618299516V33.41502618299516"/><path d="M0 -46.59439381786957V46.59439381786957"/><path d="M20 -40.735498634893645V40.735498634893645"/><path d="M40 -19.06265457646451V19.06265457646451"/><path d="M60 -30.49696589800258V30.49696589800258"/><path d="M80 -45.87718852110202V45.87718852110202"/><path d="M100 -42.613846467503784V42.613846467503784"/><path d="M120 -22.502848172777913V22.502848172777913"/><path d="M-140 0H140" opacity=".25" stroke-width="2"/></g>
+<text x="1140" y="316" text-anchor="end" fill="#758697" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.5">SHRENISH / SELECTED WORK</text>
 </svg>
