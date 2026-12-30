@@ -23,34 +23,30 @@ jobs:
   update-metrics:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-
     steps:
       - name: Checkout profile repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
-
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Generate profile metrics SVGs
+      - name: Generate repository and language metrics
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USERNAME: Shrenish
         run: python scripts/generate_profile_metrics.py
-
       - name: Commit and push updated SVGs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/stats/overview.svg assets/stats/languages.svg assets/stats/activity.svg
+          git add assets/stats/overview.svg assets/stats/languages.svg
           if git diff --staged --quiet; then
             echo "No metric changes to commit."
             exit 0
           fi
-          git commit -m "chore(stats): update profile telemetry SVGs"
+          git commit -m "chore(stats): update profile snapshot"
           git fetch origin main
           git rebase origin/main
           git push origin HEAD:main
