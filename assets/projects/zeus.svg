@@ -1,24 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-labelledby="title desc">
-  <title id="title">ZEUS — Interactive 3D Portfolio</title>
-  <desc id="desc">Project card for ZEUS, a seven-district interactive 3D portfolio built with Next.js, TypeScript, Three.js, and React Three Fiber.</desc>
-  <defs>
-    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#FF6AD5"/><stop offset=".55" stop-color="#9D7BFF"/><stop offset="1" stop-color="#00E5FF"/></linearGradient>
-    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#C9D1D9" stroke-opacity=".07"/></pattern>
-  </defs>
-  <rect width="1100" height="300" rx="16" fill="#0D1117" stroke="#9D7BFF"/>
-  <rect width="1100" height="300" rx="16" fill="url(#grid)"/>
-  <rect width="1100" height="5" rx="2.5" fill="url(#edge)"/>
-  <text x="42" y="54" fill="#FF6AD5" font-family="monospace" font-size="15" font-weight="700" letter-spacing="3">01 / FLAGSHIP BUILD</text>
-  <text x="42" y="120" fill="#C9D1D9" font-family="Arial, sans-serif" font-size="52" font-weight="700">ZEUS</text>
-  <text x="44" y="158" fill="#00E5FF" font-family="monospace" font-size="16" letter-spacing="2">INTERACTIVE 3D PORTFOLIO</text>
-  <text x="44" y="205" fill="#C9D1D9" font-family="Arial, sans-serif" font-size="19">Seven connected districts turn the portfolio into a navigable world.</text>
-  <text x="44" y="242" fill="#FFD166" font-family="monospace" font-size="14">NEXT.JS  /  TYPESCRIPT  /  THREE.JS  /  R3F</text>
-  <g transform="translate(865 151)" fill="none" stroke="url(#edge)" stroke-width="2">
-    <path d="M0 -94L82 -47L82 47L0 94L-82 47L-82 -47Z" opacity=".7"/>
-    <path d="M0 -64L56 -32L56 32L0 64L-56 32L-56 -32Z" opacity=".75"/>
-    <path d="M0 -94V-64M82 -47L56 -32M82 47L56 32M0 94V64M-82 47L-56 32M-82 -47L-56 -32"/>
-    <circle r="22" fill="#9D7BFF" fill-opacity=".18" stroke="#00E5FF"/>
-    <circle r="5" fill="#FFD166" stroke="none"/>
-  </g>
-  <text x="1055" y="270" text-anchor="end" fill="#C9D1D9" opacity=".6" font-family="monospace" font-size="11" letter-spacing="2">SHRENISH / 2026</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">ZEUS — A portfolio you can explore, not just scroll.</title>
+<desc id="desc">Seven connected districts built as a navigable 3D environment. Technologies: NEXT.JS   /   TYPESCRIPT   /   THREE.JS   /   REACT THREE FIBER.</desc>
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#C9D1D9" stroke-opacity=".055"/></pattern><linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#FF6AD5"/><stop offset="1" stop-color="#0D1117" stop-opacity="0"/></linearGradient></defs>
+<rect width="1200" height="340" rx="14" fill="#0D1117" stroke="#344454" stroke-width="2"/>
+<rect width="1200" height="340" rx="14" fill="url(#grid)"/>
+<rect x="0" y="0" width="8" height="340" rx="4" fill="#FF6AD5"/>
+<text x="52" y="58" fill="#FF6AD5" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="2">01 / FLAGSHIP · INTERACTIVE 3D PORTFOLIO</text>
+<text x="48" y="142" fill="#F0F4F7" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="800" letter-spacing=".5">ZEUS</text>
+<path d="M52 165H660" stroke="url(#fade)" stroke-width="3"/>
+<text x="52" y="211" fill="#C9D1D9" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700">A portfolio you can explore, not just scroll.</text>
+<text x="52" y="252" fill="#C9D1D9" font-family="Arial, Helvetica, sans-serif" font-size="21">Seven connected districts built as a navigable 3D environment.</text>
+<text x="52" y="305" fill="#FFD166" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="600" letter-spacing=".5">NEXT.JS   /   TYPESCRIPT   /   THREE.JS   /   REACT THREE FIBER</text>
+<path d="M745 52V288" stroke="#344454" stroke-width="1"/>
+<g transform="translate(965 170)" fill="none" stroke="#FF6AD5" stroke-width="3"><path d="M0 -90L90 -40V55L0 105L-90 55V-40Z"/><path d="M0 -90V5M90 -40L0 5L-90 -40M0 5V105"/><path d="M-44 -64L45 -14V34L-44 -15Z" opacity=".35"/></g>
+<text x="1140" y="316" text-anchor="end" fill="#758697" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.5">SHRENISH / SELECTED WORK</text>
 </svg>
