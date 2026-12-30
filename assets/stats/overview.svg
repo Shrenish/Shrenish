@@ -1,35 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="540" height="244" viewBox="0 0 540 244" role="img" aria-labelledby="title desc">
-  <title id="title">GitHub Overview Metrics for Shrenish</title>
-  <desc id="desc">365-day contributions: 179, public repositories: 16, public stars: 0, followers: 4.</desc>
-  <rect width="540" height="244" rx="10" fill="#0D1117" stroke="#9D7BFF"/>
-  <text x="18" y="30" fill="#00E5FF" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4">GITHUB / OVERVIEW</text>
-  <text x="522" y="30" text-anchor="end" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.5">2026-12-30 11:56 UTC</text>
-  <g transform="translate(18, 58)">
-    <rect width="248" height="72" rx="7" fill="#0D1117" stroke="#00E5FF" stroke-width="1"/>
-    <rect width="3" height="72" rx="1.5" fill="#00E5FF"/>
-    <text x="14" y="18" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing=".7">CONTRIBUTIONS / 365D</text>
-    <text x="14" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25" font-weight="800">179</text>
-    <text x="96" y="47" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2">GitHub-recognized activity</text>
-  </g>
-  <g transform="translate(284, 58)">
-    <rect width="248" height="72" rx="7" fill="#0D1117" stroke="#9D7BFF" stroke-width="1"/>
-    <rect width="3" height="72" rx="1.5" fill="#9D7BFF"/>
-    <text x="14" y="18" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing=".7">PUBLIC REPOSITORIES</text>
-    <text x="14" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25" font-weight="800">16</text>
-    <text x="96" y="47" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2">13 original / 3 forked</text>
-  </g>
-  <g transform="translate(18, 144)">
-    <rect width="248" height="72" rx="7" fill="#0D1117" stroke="#FFD166" stroke-width="1"/>
-    <rect width="3" height="72" rx="1.5" fill="#FFD166"/>
-    <text x="14" y="18" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing=".7">PUBLIC STARS</text>
-    <text x="14" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25" font-weight="800">0</text>
-    <text x="96" y="47" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2">Across original public repos</text>
-  </g>
-  <g transform="translate(284, 144)">
-    <rect width="248" height="72" rx="7" fill="#0D1117" stroke="#FF6AD5" stroke-width="1"/>
-    <rect width="3" height="72" rx="1.5" fill="#FF6AD5"/>
-    <text x="14" y="18" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing=".7">FOLLOWERS</text>
-    <text x="14" y="48" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="25" font-weight="800">4</text>
-    <text x="96" y="47" fill="#C9D1D9" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="8.2">GitHub network</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="270" viewBox="0 0 1160 270" role="img" aria-labelledby="title desc">
+<title id="title">GitHub Overview Metrics for Shrenish</title>
+<desc id="desc">Last verified metrics at 2026-12-30 11:56 UTC: 179 contributions in the trailing 365 days, 16 public repositories, zero public stars, and four followers.</desc>
+<rect width="1160" height="270" rx="14" fill="#0D1117" stroke="#9D7BFF" stroke-width="2"/>
+<text x="30" y="46" fill="#00E5FF" font-family="Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="2">GITHUB OVERVIEW</text>
+<text x="1130" y="46" text-anchor="end" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="14">Updated 30 Dec 2026 · 11:56 UTC</text>
+<g transform="translate(28 76)">
+<rect width="260" height="164" rx="10" fill="#111922" stroke="#00E5FF" stroke-width="2"/>
+<rect width="6" height="164" rx="3" fill="#00E5FF"/>
+<text x="22" y="36" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="16" font-weight="700">CONTRIBUTIONS / 365D</text>
+<text x="22" y="112" fill="#F3F6F8" font-family="Arial,sans-serif" font-size="64" font-weight="800">179</text>
+<text x="22" y="143" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="16">GitHub-recognized activity</text>
+</g>
+<g transform="translate(316 76)">
+<rect width="260" height="164" rx="10" fill="#111922" stroke="#9D7BFF" stroke-width="2"/>
+<rect width="6" height="164" rx="3" fill="#9D7BFF"/>
+<text x="22" y="36" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="16" font-weight="700">PUBLIC REPOSITORIES</text>
+<text x="22" y="112" fill="#F3F6F8" font-family="Arial,sans-serif" font-size="64" font-weight="800">16</text>
+<text x="22" y="143" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="16">13 original · 3 forked</text>
+</g>
+<g transform="translate(604 76)">
+<rect width="260" height="164" rx="10" fill="#111922" stroke="#FFD166" stroke-width="2"/>
+<rect width="6" height="164" rx="3" fill="#FFD166"/>
+<text x="22" y="36" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="16" font-weight="700">PUBLIC STARS</text>
+<text x="22" y="112" fill="#F3F6F8" font-family="Arial,sans-serif" font-size="64" font-weight="800">0</text>
+<text x="22" y="143" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="16">Across original public repos</text>
+</g>
+<g transform="translate(892 76)">
+<rect width="240" height="164" rx="10" fill="#111922" stroke="#FF6AD5" stroke-width="2"/>
+<rect width="6" height="164" rx="3" fill="#FF6AD5"/>
+<text x="22" y="36" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="16" font-weight="700">FOLLOWERS</text>
+<text x="22" y="112" fill="#F3F6F8" font-family="Arial,sans-serif" font-size="64" font-weight="800">4</text>
+<text x="22" y="143" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="16">GitHub network</text>
+</g>
 </svg>
