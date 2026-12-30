@@ -1,17 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="255" viewBox="0 0 1200 255" role="img" aria-labelledby="title desc">
 <title id="title">AURA — A wearable prototype for sensory-overload support.</title>
-<desc id="desc">Sensor telemetry, BLE communication, backend services, and exploratory ML workflows. Technologies: ESP32-S3   /   MAX30102   /   TMP117   /   FASTAPI   /   SCIKIT-LEARN.</desc>
-<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#C9D1D9" stroke-opacity=".055"/></pattern><linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9D7BFF"/><stop offset="1" stop-color="#0D1117" stop-opacity="0"/></linearGradient></defs>
-<rect width="1200" height="340" rx="14" fill="#0D1117" stroke="#344454" stroke-width="2"/>
-<rect width="1200" height="340" rx="14" fill="url(#grid)"/>
-<rect x="0" y="0" width="8" height="340" rx="4" fill="#9D7BFF"/>
-<text x="52" y="58" fill="#9D7BFF" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="18" font-weight="700" letter-spacing="2">03 / COLLABORATIVE PROJECT · CONTRIBUTOR</text>
-<text x="48" y="142" fill="#F0F4F7" font-family="Arial, Helvetica, sans-serif" font-size="66" font-weight="800" letter-spacing=".5">AURA</text>
-<path d="M52 165H660" stroke="url(#fade)" stroke-width="3"/>
-<text x="52" y="211" fill="#C9D1D9" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700">A wearable prototype for sensory-overload support.</text>
-<text x="52" y="252" fill="#C9D1D9" font-family="Arial, Helvetica, sans-serif" font-size="21">Sensor telemetry, BLE communication, backend services, and exploratory ML workflows.</text>
-<text x="52" y="305" fill="#FFD166" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="16" font-weight="600" letter-spacing=".5">ESP32-S3   /   MAX30102   /   TMP117   /   FASTAPI   /   SCIKIT-LEARN</text>
-<path d="M745 52V288" stroke="#344454" stroke-width="1"/>
-<g transform="translate(960 168)" fill="none" stroke="#9D7BFF" stroke-width="3"><circle r="86"/><circle r="56"/><circle r="26"/><path d="M0 -112V-85M112 0H85M0 112V85M-112 0H-85M-79 -79L-60 -60M79 79L60 60M-79 79L-60 60M79 -79L60 -60"/><circle r="9" fill="#9D7BFF"/><path d="M-150 0H-112M112 0H150M0 -150V-112M0 112V150" opacity=".45"/></g>
-<text x="1140" y="316" text-anchor="end" fill="#758697" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" letter-spacing="1.5">SHRENISH / SELECTED WORK</text>
+<desc id="desc">Sensor telemetry, BLE communication, backend services, and exploratory ML workflows. Technologies: ESP32-S3  /  MAX30102  /  TMP117  /  FASTAPI  /  SCIKIT-LEARN.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#C9D1D9" stroke-opacity=".05"/></pattern><linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9D7BFF"/><stop offset="1" stop-color="#0D1117" stop-opacity="0"/></linearGradient></defs>
+<rect width="1200" height="255" rx="12" fill="#0D1117" stroke="#344454" stroke-width="2"/>
+<rect width="1200" height="255" rx="12" fill="url(#grid)"/>
+<rect width="6" height="255" rx="3" fill="#9D7BFF"/>
+<text x="42" y="43" fill="#9D7BFF" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" letter-spacing="1.2">03 / COLLABORATIVE PROJECT · CONTRIBUTOR</text>
+<text x="40" y="112" fill="#F1F5F8" font-family="Arial,Helvetica,sans-serif" font-size="62" font-weight="800">AURA</text>
+<path d="M42 130H720" stroke="url(#edge)" stroke-width="2.5"/>
+<text x="42" y="166" fill="#F1F5F8" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700">A wearable prototype for sensory-overload support.</text>
+<text x="42" y="199" fill="#C9D1D9" font-family="Arial,Helvetica,sans-serif" font-size="21">Sensor telemetry, BLE communication, backend services, and exploratory ML workflows.</text>
+<text x="42" y="235" fill="#FFD166" font-family="ui-monospace,Consolas,monospace" font-size="15" font-weight="600">ESP32-S3  /  MAX30102  /  TMP117  /  FASTAPI  /  SCIKIT-LEARN</text>
+<path d="M790 36V220" stroke="#344454" stroke-width="1"/>
+<g transform="translate(1000 130)" fill="none" stroke="#9D7BFF" stroke-width="3"><circle r="68"/><circle r="43"/><circle r="18"/><path d="M0 -92V-68M92 0H68M0 92V68M-92 0H-68M-65 -65L-48 -48M65 65L48 48M-65 65L-48 48M65 -65L48 -48"/><circle r="7" fill="#9D7BFF"/></g>
+<text x="1152" y="239" text-anchor="end" fill="#758697" font-family="ui-monospace,Consolas,monospace" font-size="10" letter-spacing="1">SHRENISH / SELECTED WORK</text>
 </svg>
