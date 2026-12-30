@@ -1,11 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="220" viewBox="0 0 1160 220" role="img" aria-labelledby="title desc">
-<title id="title">GitHub Overview Metrics for Shrenish</title>
-<desc id="desc">Last verified snapshot: 179 contributions in the previous 365 days, 16 public repositories, zero public stars, four followers. Snapshot dated 30 December 2026.</desc>
-<rect width="1160" height="220" rx="12" fill="#0D1117" stroke="#9D7BFF" stroke-width="1.5"/>
-<text x="24" y="36" fill="#00E5FF" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="1">GITHUB OVERVIEW</text>
-<text x="1136" y="36" text-anchor="end" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="12">30 Dec 2026 · 11:56 UTC</text>
-<g transform="translate(24 64)"><rect width="270" height="132" rx="9" fill="#111922" stroke="#00E5FF" stroke-width="1.6"/><rect width="5" height="132" rx="2.5" fill="#00E5FF"/><text x="18" y="30" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="15" font-weight="700">CONTRIBUTIONS / 365D</text><text x="18" y="88" fill="#F1F5F8" font-family="Arial,sans-serif" font-size="52" font-weight="800">179</text><text x="18" y="115" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="14">GitHub contributions</text></g>
-<g transform="translate(310 64)"><rect width="270" height="132" rx="9" fill="#111922" stroke="#9D7BFF" stroke-width="1.6"/><rect width="5" height="132" rx="2.5" fill="#9D7BFF"/><text x="18" y="30" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="15" font-weight="700">PUBLIC REPOSITORIES</text><text x="18" y="88" fill="#F1F5F8" font-family="Arial,sans-serif" font-size="52" font-weight="800">16</text><text x="18" y="115" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="14">13 original / 3 forks</text></g>
-<g transform="translate(596 64)"><rect width="270" height="132" rx="9" fill="#111922" stroke="#FFD166" stroke-width="1.6"/><rect width="5" height="132" rx="2.5" fill="#FFD166"/><text x="18" y="30" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="15" font-weight="700">PUBLIC STARS</text><text x="18" y="88" fill="#F1F5F8" font-family="Arial,sans-serif" font-size="52" font-weight="800">0</text><text x="18" y="115" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="14">Across original public repos</text></g>
-<g transform="translate(882 64)"><rect width="254" height="132" rx="9" fill="#111922" stroke="#FF6AD5" stroke-width="1.6"/><rect width="5" height="132" rx="2.5" fill="#FF6AD5"/><text x="18" y="30" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="15" font-weight="700">FOLLOWERS</text><text x="18" y="88" fill="#F1F5F8" font-family="Arial,sans-serif" font-size="52" font-weight="800">4</text><text x="18" y="115" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="14">GitHub profile</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="194" viewBox="0 0 1160 194" role="img" aria-labelledby="title desc">
+<title id="title">GitHub development footprint for Shrenish</title>
+<desc id="desc">Last verified profile snapshot: 16 public repositories, 13 original public repositories, and 4 followers. Updated 30 December 2026.</desc>
+<rect width="1160" height="194" rx="13" fill="#0D1117" stroke="#344454" stroke-width="1.5"/>
+<text x="25" y="34" fill="#F1F5F8" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="1.2">DEVELOPMENT FOOTPRINT</text>
+<text x="1135" y="34" text-anchor="end" fill="#93A3B0" font-family="Arial,sans-serif" font-size="12">LAST VERIFIED · 30 DEC 2026</text>
+<g transform="translate(25 58)">
+<rect width="350" height="116" rx="11" fill="#111922" stroke="#00E5FF" stroke-width="1.7"/><rect width="6" height="116" rx="3" fill="#00E5FF"/>
+<text x="23" y="31" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="16" font-weight="700">PUBLIC REPOSITORIES</text>
+<text x="23" y="83" fill="#F1F5F8" font-family="Arial,sans-serif" font-size="47" font-weight="800">16</text>
+<text x="23" y="105" fill="#93A3B0" font-family="Arial,sans-serif" font-size="13">All public repositories</text>
+</g>
+<g transform="translate(405 58)">
+<rect width="350" height="116" rx="11" fill="#111922" stroke="#9D7BFF" stroke-width="1.7"/><rect width="6" height="116" rx="3" fill="#9D7BFF"/>
+<text x="23" y="31" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="16" font-weight="700">ORIGINAL REPOSITORIES</text>
+<text x="23" y="83" fill="#F1F5F8" font-family="Arial,sans-serif" font-size="47" font-weight="800">13</text>
+<text x="23" y="105" fill="#93A3B0" font-family="Arial,sans-serif" font-size="13">Non-fork public repositories</text>
+</g>
+<g transform="translate(785 58)">
+<rect width="350" height="116" rx="11" fill="#111922" stroke="#FF6AD5" stroke-width="1.7"/><rect width="6" height="116" rx="3" fill="#FF6AD5"/>
+<text x="23" y="31" fill="#C9D1D9" font-family="Arial,sans-serif" font-size="16" font-weight="700">FOLLOWERS</text>
+<text x="23" y="83" fill="#F1F5F8" font-family="Arial,sans-serif" font-size="47" font-weight="800">4</text>
+<text x="23" y="105" fill="#93A3B0" font-family="Arial,sans-serif" font-size="13">GitHub profile network</text>
+</g>
 </svg>
