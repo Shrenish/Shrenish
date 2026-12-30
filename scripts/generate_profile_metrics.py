@@ -1,15 +1,5 @@
 #!/usr/bin/env python3
-"""Generate verified GitHub profile statistics SVGs for Shrenish.
-
-Queries GitHub's GraphQL API using GITHUB_TOKEN (or GH_TOKEN) and writes
-three SVG visualizations to assets/stats/:
-  - overview.svg
-  - languages.svg
-  - activity.svg
-
-On API or validation failure, the script exits non-zero without overwriting
-existing SVG files.
-"""
+"""Generate compact, verified GitHub profile overview and language SVGs."""
 
 from __future__ import annotations
 
@@ -28,35 +18,18 @@ GRAPHQL_URL = "https://api.github.com/graphql"
 OUT_DIR = Path(__file__).resolve().parent.parent / "assets" / "stats"
 
 PALETTE = {
-    "bg": "#0D1117",
-    "card": "#0D1117",
-    "border": "#9D7BFF",
-    "text": "#C9D1D9",
-    "muted": "#C9D1D9",
-    "subtle": "#C9D1D9",
-    "teal": "#00E5FF",
-    "blue": "#9D7BFF",
-    "amber": "#FFD166",
-    "rose": "#FF6AD5",
+    "bg": "#0D1117", "border": "#344454", "text": "#F1F5F8",
+    "muted": "#C9D1D9", "subtle": "#93A3B0", "pink": "#FF6AD5",
+    "cyan": "#00E5FF", "amber": "#FFD166", "lime": "#7CFF6B",
+    "violet": "#9D7BFF",
 }
-
-LANG_FALLBACK_COLORS = [
-    "#FF6AD5",
-    "#00E5FF",
-    "#FFD166",
-    "#7CFF6B",
-    "#9D7BFF",
-]
+FALLBACK = [PALETTE["pink"], PALETTE["cyan"], PALETTE["amber"], PALETTE["lime"], PALETTE["violet"]]
 
 QUERY = """
 query($login: String!) {
   user(login: $login) {
-    followers {
-      totalCount
-    }
-    allPublicRepos: repositories(ownerAffiliations: OWNER, privacy: PUBLIC) {
-      totalCount
-    }
+    followers { totalCount }
+    allPublicRepos: repositories(ownerAffiliations: OWNER, privacy: PUBLIC) { totalCount }
     originalPublicRepos: repositories(
       first: 100
       ownerAffiliations: OWNER
@@ -65,27 +38,8 @@ query($login: String!) {
     ) {
       totalCount
       nodes {
-        name
-        stargazerCount
         languages(first: 10, orderBy: { field: SIZE, direction: DESC }) {
-          edges {
-            size
-            node {
-              name
-              color
-            }
-          }
-        }
-      }
-    }
-    contributionsCollection {
-      contributionCalendar {
-        totalContributions
-        weeks {
-          contributionDays {
-            date
-            contributionCount
-          }
+          edges { size node { name color } }
         }
       }
     }
@@ -94,158 +48,111 @@ query($login: String!) {
 """
 
 
-def fetch_github_data(token: str, username: str) -> dict:
-    payload = json.dumps({"query": QUERY, "variables": {"login": username}}).encode("utf-8")
-    req = urllib.request.Request(
+def fetch_github_data(token: str) -> dict:
+    payload = json.dumps({"query": QUERY, "variables": {"login": USERNAME}}).encode("utf-8")
+    request = urllib.request.Request(
         GRAPHQL_URL,
         data=payload,
         headers={
             "Authorization": f"Bearer {token}",
             "Content-Type": "application/json",
-            "User-Agent": "Shrenish-Profile-Metrics/1.0",
+            "User-Agent": "Shrenish-Profile-Metrics/2.0",
         },
         method="POST",
     )
     try:
-        with urllib.request.urlopen(req, timeout=20) as resp:
-            body = json.loads(resp.read().decode("utf-8"))
+        with urllib.request.urlopen(request, timeout=25) as response:
+            body = json.loads(response.read().decode("utf-8"))
     except urllib.error.HTTPError as exc:
         detail = exc.read().decode("utf-8", errors="replace")
         raise RuntimeError(f"GitHub GraphQL HTTP {exc.code}: {detail}") from exc
     except urllib.error.URLError as exc:
         raise RuntimeError(f"GitHub GraphQL network error: {exc.reason}") from exc
 
-    if "errors" in body:
+    if body.get("errors"):
         raise RuntimeError(f"GitHub GraphQL errors: {body['errors']}")
     user = body.get("data", {}).get("user")
     if not user:
-        raise RuntimeError(f"User '{username}' not found in GitHub GraphQL response.")
+        raise RuntimeError(f"GitHub user '{USERNAME}' was not returned.")
     return user
 
 
-def format_bytes(num_bytes: int) -> str:
-    if num_bytes >= 1_000_000:
-        return f"{num_bytes / 1_000_000:.1f} MB"
-    if num_bytes >= 1_000:
-        return f"{num_bytes / 1_000:.1f} KB"
-    return f"{num_bytes} B"
-
-
-def render_overview_svg(
-    contributions_365: int,
-    total_public_repos: int,
-    original_public_repos: int,
-    total_stars: int,
-    followers: int,
-    updated_at: str,
-) -> str:
-    metrics = [
-        ("CONTRIBUTIONS / 365D", f"{contributions_365:,}", "GitHub contributions", PALETTE["teal"]),
-        ("PUBLIC REPOSITORIES", f"{total_public_repos:,}", f"{original_public_repos} original / {total_public_repos - original_public_repos} forks", PALETTE["blue"]),
-        ("PUBLIC STARS", f"{total_stars:,}", "Across original public repos", PALETTE["amber"]),
-        ("FOLLOWERS", f"{followers:,}", "GitHub profile followers", PALETTE["rose"]),
+def render_overview_svg(total_repos: int, original_repos: int, followers: int, updated_at: str) -> str:
+    cards = [
+        ("PUBLIC REPOSITORIES", total_repos, "All public repositories", PALETTE["cyan"]),
+        ("ORIGINAL REPOSITORIES", original_repos, "Non-fork public repositories", PALETTE["violet"]),
+        ("FOLLOWERS", followers, "GitHub profile network", PALETTE["pink"]),
     ]
-    cards = []
-    for idx, (label, value, sub, color) in enumerate(metrics):
-        x = 24 + idx * 286
-        cards.append(
-            f"""  <g transform="translate({x}, 64)">
-    <rect width="270" height="132" rx="9" fill="#111922" stroke="{color}" stroke-width="1.6"/>
-    <rect width="5" height="132" rx="2.5" fill="{color}"/>
-    <text x="18" y="30" fill="{PALETTE['muted']}" font-family="Arial, sans-serif" font-size="15" font-weight="700">{html.escape(label)}</text>
-    <text x="18" y="88" fill="{PALETTE['text']}" font-family="Arial, sans-serif" font-size="52" font-weight="800">{html.escape(value)}</text>
-    <text x="18" y="115" fill="{PALETTE['subtle']}" font-family="Arial, sans-serif" font-size="14">{html.escape(sub)}</text>
-  </g>"""
+    groups = []
+    for index, (label, value, note, color) in enumerate(cards):
+        x = 25 + index * 380
+        groups.append(
+            f"""<g transform="translate({x}, 58)">
+  <rect width="350" height="116" rx="11" fill="#111922" stroke="{color}" stroke-width="1.7"/>
+  <rect width="6" height="116" rx="3" fill="{color}"/>
+  <text x="23" y="31" fill="{PALETTE['muted']}" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing=".4">{html.escape(label)}</text>
+  <text x="23" y="83" fill="{PALETTE['text']}" font-family="Arial,sans-serif" font-size="47" font-weight="800">{value:,}</text>
+  <text x="23" y="105" fill="{PALETTE['subtle']}" font-family="Arial,sans-serif" font-size="13">{html.escape(note)}</text>
+</g>"""
         )
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="220" viewBox="0 0 1160 220" role="img" aria-labelledby="title desc">
-  <title id="title">GitHub Overview Metrics for {html.escape(USERNAME)}</title>
-  <desc id="desc">365-day contributions: {contributions_365}, public repositories: {total_public_repos}, public stars: {total_stars}, followers: {followers}.</desc>
-  <rect width="1160" height="220" rx="12" fill="{PALETTE['bg']}" stroke="{PALETTE['border']}" stroke-width="1.5"/>
-  <text x="24" y="36" fill="{PALETTE['teal']}" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="1">GITHUB OVERVIEW</text>
-  <text x="1136" y="36" text-anchor="end" fill="{PALETTE['subtle']}" font-family="Arial, sans-serif" font-size="12">{html.escape(updated_at)}</text>
-{chr(10).join(cards)}
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="194" viewBox="0 0 1160 194" role="img" aria-labelledby="title desc">
+<title id="title">GitHub profile snapshot for {html.escape(USERNAME)}</title>
+<desc id="desc">Public repositories: {total_repos}; original public repositories: {original_repos}; followers: {followers}.</desc>
+<rect width="1160" height="194" rx="13" fill="{PALETTE['bg']}" stroke="{PALETTE['border']}" stroke-width="1.5"/>
+<text x="25" y="34" fill="{PALETTE['text']}" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="1.2">PROFILE SNAPSHOT</text>
+<text x="1135" y="34" text-anchor="end" fill="{PALETTE['subtle']}" font-family="Arial,sans-serif" font-size="12">UPDATED {html.escape(updated_at)}</text>
+{chr(10).join(groups)}
 </svg>
 """
 
 
-def render_languages_svg(lang_bytes: list[tuple[str, int, str]], updated_at: str) -> str:
-    total = sum(size for _, size, _ in lang_bytes)
+def render_languages_svg(language_bytes: list[tuple[str, int, str]], updated_at: str) -> str:
+    total = sum(size for _, size, _ in language_bytes)
     if total <= 0:
-        raise RuntimeError("Total language bytes is zero; refusing to render empty chart.")
+        raise RuntimeError("No language byte data was returned; refusing to overwrite the chart.")
 
-    visible = lang_bytes[:8]
-    other_size = total - sum(size for _, size, _ in visible)
-    plot_items = list(visible)
-    if other_size > 0:
-        plot_items.append(("Other", other_size, "#7CFF6B"))
+    visible = language_bytes[:8]
+    other_bytes = total - sum(size for _, size, _ in visible)
+    plot = list(visible)
+    if other_bytes:
+        plot.append(("Other", other_bytes, PALETTE["lime"]))
 
-    bar_x, bar_y, bar_w, bar_h = 28, 72, 1104, 22
+    bar_x, bar_y, bar_w, bar_h = 28, 74, 1104, 23
     segments = []
-    current_x = float(bar_x)
-    for name, size, color in plot_items:
+    cursor = float(bar_x)
+    for name, size, color in plot:
         width = (size / total) * bar_w
-        if width > 0:
+        if width > 0.15:
             segments.append(
-                f'    <rect x="{current_x:.2f}" y="{bar_y}" width="{width:.2f}" height="{bar_h}" fill="{html.escape(color)}"/>'
+                f'<rect x="{cursor:.2f}" y="{bar_y}" width="{width:.2f}" height="{bar_h}" fill="{html.escape(color)}"/>'
             )
-        current_x += width
+        cursor += width
 
-    legend_items = []
-    for idx, (name, size, color) in enumerate(plot_items):
-        col = idx % 4
-        row = idx // 4
-        x = 34 + col * 282
-        y = 154 + row * 62
-        pct = (size / total) * 100
-        legend_items.append(
-            f"""  <g transform="translate({x}, {y})">
-    <rect x="0" y="-16" width="15" height="15" rx="3" fill="{html.escape(color)}"/>
-    <text x="24" y="0" fill="{PALETTE['text']}" font-family="Arial, sans-serif" font-size="18" font-weight="700">{html.escape(name)}</text>
-    <text x="248" y="0" text-anchor="end" fill="{PALETTE['muted']}" font-family="Arial, sans-serif" font-size="17">{pct:.1f}%</text>
-  </g>"""
+    legends = []
+    for index, (name, size, color) in enumerate(plot):
+        column, row = index % 4, index // 4
+        x = 34 + column * 282
+        y = 151 + row * 59
+        percentage = size / total * 100
+        legends.append(
+            f"""<g transform="translate({x}, {y})">
+  <rect width="15" height="15" y="-14" rx="3" fill="{html.escape(color)}"/>
+  <text x="24" y="0" fill="{PALETTE['text']}" font-family="Arial,sans-serif" font-size="17" font-weight="700">{html.escape(name)}</text>
+  <text x="248" y="0" text-anchor="end" fill="{PALETTE['muted']}" font-family="Arial,sans-serif" font-size="16">{percentage:.1f}%</text>
+</g>"""
         )
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="285" viewBox="0 0 1160 285" role="img" aria-labelledby="title desc">
-  <title id="title">Top Languages by Repository Bytes</title>
-  <desc id="desc">Top eight languages plus other, calculated from code bytes across public non-fork repositories owned by {html.escape(USERNAME)}.</desc>
-  <defs><clipPath id="barClip"><rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="7"/></clipPath></defs>
-  <rect width="1160" height="285" rx="12" fill="{PALETTE['bg']}" stroke="{PALETTE['border']}" stroke-width="1.5"/>
-  <text x="28" y="38" fill="{PALETTE['blue']}" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="1">LANGUAGES / CODE BYTES</text>
-  <text x="1132" y="38" text-anchor="end" fill="{PALETTE['subtle']}" font-family="Arial, sans-serif" font-size="12">{html.escape(updated_at)}</text>
-  <g clip-path="url(#barClip)">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="270" viewBox="0 0 1160 270" role="img" aria-labelledby="title desc">
+<title id="title">Top languages by repository code bytes</title>
+<desc id="desc">Language share across original public repositories owned by {html.escape(USERNAME)}. Percentages describe code bytes, not proficiency.</desc>
+<defs><clipPath id="languagesBar"><rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="7"/></clipPath></defs>
+<rect width="1160" height="270" rx="13" fill="{PALETTE['bg']}" stroke="{PALETTE['border']}" stroke-width="1.5"/>
+<text x="28" y="39" fill="{PALETTE['cyan']}" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="1.1">LANGUAGE MIX / CODE BYTES</text>
+<text x="1132" y="39" text-anchor="end" fill="{PALETTE['subtle']}" font-family="Arial,sans-serif" font-size="12">UPDATED {html.escape(updated_at)}</text>
+<g clip-path="url(#languagesBar)">
 {chr(10).join(segments)}
-  </g>
-{chr(10).join(legend_items)}
-</svg>
-"""
-
-
-def render_activity_svg(monthly_counts: list[tuple[str, int]], updated_at: str) -> str:
-    max_val = max((c for _, c in monthly_counts), default=1) or 1
-    bars = []
-    chart_bottom = 222
-    max_bar_h = 126
-    for idx, (label, count) in enumerate(monthly_counts):
-        x = 42 + idx * 92
-        bar_h = max(5, int((count / max_val) * max_bar_h)) if count > 0 else 3
-        y = chart_bottom - bar_h
-        color = PALETTE["teal"] if count >= max_val * 0.65 else (PALETTE["blue"] if count > 0 else PALETTE["border"])
-        bars.append(
-            f"""  <g>
-    <rect x="{x}" y="{y}" width="56" height="{bar_h}" rx="5" fill="{color}"/>
-    <text x="{x + 28}" y="{y - 10}" text-anchor="middle" fill="{PALETTE['text']}" font-family="Arial, sans-serif" font-size="16" font-weight="700">{count}</text>
-    <text x="{x + 28}" y="258" text-anchor="middle" fill="{PALETTE['muted']}" font-family="Arial, sans-serif" font-size="16">{html.escape(label)}</text>
-  </g>"""
-        )
-
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="285" viewBox="0 0 1160 285" role="img" aria-labelledby="title desc">
-  <title id="title">12-Month Contribution Rhythm for {html.escape(USERNAME)}</title>
-  <desc id="desc">Monthly GitHub contribution counts over the last 12 months.</desc>
-  <rect width="1160" height="285" rx="12" fill="{PALETTE['bg']}" stroke="{PALETTE['border']}" stroke-width="1.5"/>
-  <text x="28" y="38" fill="{PALETTE['amber']}" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="1">CONTRIBUTION RHYTHM / 12 MONTHS</text>
-  <text x="1132" y="38" text-anchor="end" fill="{PALETTE['subtle']}" font-family="Arial, sans-serif" font-size="12">{html.escape(updated_at)}</text>
-  <line x1="28" y1="{chart_bottom}" x2="1132" y2="{chart_bottom}" stroke="{PALETTE['border']}" stroke-width="1.5"/>
-{chr(10).join(bars)}
+</g>
+{chr(10).join(legends)}
 </svg>
 """
 
@@ -253,60 +160,40 @@ def render_activity_svg(monthly_counts: list[tuple[str, int]], updated_at: str) 
 def main() -> int:
     token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     if not token:
-        print("Error: GITHUB_TOKEN or GH_TOKEN environment variable is required.", file=sys.stderr)
+        print("Error: GITHUB_TOKEN or GH_TOKEN is required.", file=sys.stderr)
         return 1
 
-    user = fetch_github_data(token, USERNAME)
-
+    user = fetch_github_data(token)
+    total_repos = user["allPublicRepos"]["totalCount"]
+    original = user["originalPublicRepos"]
+    original_repos = original["totalCount"]
     followers = user["followers"]["totalCount"]
-    total_public_repos = user["allPublicRepos"]["totalCount"]
-    orig_repos = user["originalPublicRepos"]["nodes"]
-    original_public_repos = user["originalPublicRepos"]["totalCount"]
-    total_stars = sum(r.get("stargazerCount", 0) for r in orig_repos)
 
-    lang_totals: dict[str, int] = defaultdict(int)
-    for repo in orig_repos:
-        for edge in repo.get("languages", {}).get("edges", []):
+    totals: dict[str, int] = defaultdict(int)
+    colors: dict[str, str] = {}
+    for repository in original["nodes"]:
+        for edge in repository.get("languages", {}).get("edges", []):
             name = edge["node"]["name"]
-            lang_totals[name] += edge["size"]
+            totals[name] += edge["size"]
+            colors[name] = edge["node"].get("color") or ""
 
-    sorted_langs = sorted(lang_totals.items(), key=lambda kv: kv[1], reverse=True)
-    lang_list = [
-        (name, size, LANG_FALLBACK_COLORS[i % len(LANG_FALLBACK_COLORS)])
-        for i, (name, size) in enumerate(sorted_langs)
-    ]
+    sorted_languages = sorted(totals.items(), key=lambda item: item[1], reverse=True)
+    languages = []
+    for index, (name, size) in enumerate(sorted_languages):
+        color = colors.get(name) or FALLBACK[index % len(FALLBACK)]
+        languages.append((name, size, color))
 
-    cal = user["contributionsCollection"]["contributionCalendar"]
-    contributions_365 = cal["contributionCalendar"]["totalContributions"] if "contributionCalendar" in cal else cal["totalContributions"]
-
-    monthly_map: dict[str, int] = defaultdict(int)
-    for week in cal["weeks"]:
-        for day in week["contributionDays"]:
-            ym = day["date"][:7]
-            monthly_map[ym] += day["contributionCount"]
-
-    last_12_keys = sorted(monthly_map.keys())[-12:]
-    monthly_counts = [
-        (dt.datetime.strptime(ym, "%Y-%m").strftime("%b"), monthly_map[ym])
-        for ym in last_12_keys
-    ]
-
-    updated_at = dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-
-    overview_svg = render_overview_svg(
-        contributions_365, total_public_repos, original_public_repos, total_stars, followers, updated_at
-    )
-    languages_svg = render_languages_svg(lang_list, updated_at)
-    activity_svg = render_activity_svg(monthly_counts, updated_at)
+    updated_at = dt.datetime.now(dt.timezone.utc).strftime("%d %b %Y · %H:%M UTC")
+    overview_svg = render_overview_svg(total_repos, original_repos, followers, updated_at)
+    languages_svg = render_languages_svg(languages, updated_at)
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     (OUT_DIR / "overview.svg").write_text(overview_svg, encoding="utf-8")
     (OUT_DIR / "languages.svg").write_text(languages_svg, encoding="utf-8")
-    (OUT_DIR / "activity.svg").write_text(activity_svg, encoding="utf-8")
 
     print(
-        f"Generated SVGs in {OUT_DIR}: "
-        f"contributions={contributions_365}, repos={total_public_repos}, stars={total_stars}, followers={followers}"
+        f"Updated profile metrics: public_repos={total_repos}, "
+        f"original_repos={original_repos}, followers={followers}, languages={len(languages)}"
     )
     return 0
 
