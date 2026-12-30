@@ -1,0 +1,56 @@
+name: Generate AI Engineer Banner
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/generate_banner.py"
+      - ".github/workflows/generate-banner.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-banner
+  cancel-in-progress: true
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install image dependency
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-dejavu-core
+          python -m pip install --upgrade pip
+          python -m pip install Pillow
+
+      - name: Generate medium animated banner
+        run: python scripts/generate_banner.py
+
+      - name: Commit banner
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/banner-ai-engineer.gif
+          if git diff --staged --quiet; then
+            echo "Banner is already up to date."
+            exit 0
+          fi
+          git commit -m "chore(banner): regenerate medium AI engineer GIF"
+          git fetch origin main
+          git rebase origin/main
+          git push origin HEAD:main
